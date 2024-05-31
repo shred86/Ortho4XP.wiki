@@ -1,0 +1,1 @@
+Description goes here. Helpful if it's clear to users that this is just the underlying mesh and terrain tiles/textures, and not 3D objects such as buildings, trees, etc. Discussion about the various imagery sources would also be helpful.
