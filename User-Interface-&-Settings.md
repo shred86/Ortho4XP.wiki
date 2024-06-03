@@ -3,7 +3,7 @@
 
 The main window is what the user is presented when Ortho4XP is launched. 
 
-* **Latitude”/”Longitude** - Coordinates of the currently selected/active tile which is referenced by its southwestern most corner.
+* **Latitude/Longitude** - Coordinates of the currently selected/active tile which is referenced by its southwestern most corner.
 * **Imagery** – Image source used for building tiles.
 * **Zoomlevel** – Zoom level of images used for building tiles.
 * **Base Folder** – Location where the tiles will be saved. If the field is left empty, tiles will be saved in the Tiles folder in the base Ortho4XP directory.
@@ -24,7 +24,7 @@ The three gray rectangles below the build options provide a progress bar for the
 
 The Ortho4XP Config window is where you can set configuration options globally and for each individual tile. Clicking a setting name will provide information on that specific setting. That same information is provided below for reference.
 
-Vector data
+#### Vector data
 * **apt_smoothing_pix** - How much gaussian blur is applied to the elevation raster for the look up of altitude over airports. Unit is the evelation raster pixel size.
 * **road_level** - Allows to level the mesh along roads and railways. Zero means nothing such is included; "1" looks for banking ways among motorways, primary and secondary roads and railway tracks; "2" adds tertiary roads; "3" brings residential and unclassified roads; "4" takes service roads, and 5 finishes with tracks. Purge the small_roads.osm cached data if you change your mind in between the levels 2-5.
 * **road_banking_limit** - How much sloped does a roads need to be to be in order to be included in the mesh levelling process. The value is in meters, measuring the height difference between a point in the center of a road node and its closest point on the side of the road.
@@ -36,7 +36,7 @@ Vector data
 * **clean_bad_geometries** - When set, all OSM geometries are checked for self-intersection and merged between themselves in case of overlapping, allowing (hopefully!) to go around most OSM errors. This is computationally expensive, especially in places where OSM road/water data is detailed, and this is the reason for this switch, but if you are not in a hurry it is probably wise leaving it always activated.
 * **mesh_zl** - The mesh will be preprocessed to accept later any combination of imageries up to and including a zoomlevel equal to mesh_zl. Lower value could save a few tens of thousands triangles, but put a limitation on the maximum allowed imagery zoomlevel.
 
-Mesh
+#### Mesh
 * **curvature_tol** - This parameter is intrinsically linked the mesh final density. Mesh refinement is mostly based on curvature computations on the elevation data (the exact decision rule can be found in _ triunsuitable() _ in Utils/Triangle4XP.c). A higher curvature tolerance yields fewer triangles.
 * **apt_curv_tol** - If smaller, it supersedes curvature_tol over airports neighbourhoods.
 * **apt_curv_ext** - Extent (in km) around the airports where apt_curv_tol applies.
@@ -48,29 +48,29 @@ Mesh
 * ** water_smoothing** - Number of smoothing passes over all inland water triangles (sequentially set to their mean elevation).
 * ** iterate** - Allows to refine a mesh using higher resolution elevation data of local scope only (requires Gdal), typically LIDAR data. Having an iterate number is handy to go backward one step when some choice of parameters needs to be revised. REQUIRES cleaning_level=0.
 
-Masks
-* **mask_zl**
-* **masks_width**
-* **masking_mode**
-* **use_masks_for_inland**
-* **imprint_masks_to_dds**
-* **distance_masks_too**
-* **masks_use_DEM_too**
-* **masks_custom_extent**
+#### Masks
+* **mask_zl** - The zoomlevel at which the (sea) water masks are built. Masks are used for alpha channel, and this channel usually requires less resolution than the RGB ones, the reason for this (VRAM saving) parameter. If the coastline and elevation data are very detailed, it might be interesting to lift this parameter up so that the masks can reproduce this complexity.
+* **masks_width** - Maximum extent of the masks perpendicularly to the coastline (rough definition). NOTE: The value is now in meters, it used to be in ZL14 pixel size in earlier verions, the scale is roughly one to ten between both.
+* **masking_mode** - A selection of three tentative masking algorithms (still looking for the Holy Grail...). The first two (sand and rocks) requires masks_width to be a single value; the third one (3steps) requires a list of the form [a,b,c] for masks width: "a" is the length in meters of a first transition from plain imagery at the shoreline towards ratio_water transparency, "b" is the second extent zone where transparency level is kept constant equal to ratio_water, and "c" is the last extent where the masks eventually fade to nothing. The transition with rocks is more abrupt than with sand.
+* **use_masks_for_inland** - Will use masks for the inland water (lakes, rivers, etc) too, instead of the default constant transparency level determined by ratio_water. This is VRAM expensive and presumably not really worth the price.
+* **imprint_masks_to_dds** - Will apply masking directly to dds textures (at the Build Imagery/DSF step) rather than using external png files. This doubles the file size of masked textures (dxt5 vs dxt1) but reduce the overall VRAM footprint (a matter of choice!)
+* **distance_masks_too** - This will additionally build distance to coastline masks that are used in Step 3 in order to improve the bathymetric profile (otherwise too low res) and avoid steep walls close to piers or rocks. Masks_zl should not be too low to grab these details.
+* **masks_use_DEM_too** - If you have acces to high resolutions DEMs (really shines with 5m or lower), you can use the elevation in addition to the vector data in order to draw masks with higher precision. If the DEM is not high res, this option will yield unpleasant pixellisation.
+* **masks_custom_extent** - Yet another tentative to draw masks with maximizing the use of the good imagery part. Requires to draw (JOSM) the "good imagery" threshold first, but it could be one order of magnitude faster to do compared to hand tweaking the masks and the imageries one by one.
 
-DSF/Imagery
-* **high_zl_airports**
-* **cover_extent**
-* **cover_zl**
-* **water_tech**
-* **ratio_bathy**
-* **ratio_water**
-* **overlay_lod**
-* **sea_texture_blur**
-* **normal_map_strength**
-* **terrain_casts_shadow**
-* **use_decal_on_terrain**
-* **fill_nodata**
+#### DSF/Imagery
+* **high_zl_airports** - When set, textures above airports will be upgraded to a higher zoomlevel, the imagery being the same as the one they would otherwise receive. Can be limited to airports with an ICAO code for tiles with so many airports. Exceptional: use "Existing" to (try to) derive custom zl zones from the textures directory of an existing tile.
+* **cover_extent** - The extent (in km) past the airport boundary taken into account for higher ZL. Note that for VRAM efficiency higher ZL textures are fully used on their whole extent as soon as part of them are needed.
+* **cover_zl** - The zoomlevel with which to cover the airports zone when high_zl_airports is set. Note that if the cover_zl is lower than the zoomlevel which would otherwise be applied on a specific zone, the latter is used.
+* **water_tech** - Water tech type. XP12 uses a new (partly in construction) rendering tech, XP11 + bathy uses a more traditionnal blend. Both allows for 3D water.
+* **ratio_bathy** - Bathymetry multiplier for near shore vertices. In the range [0,1].
+* **ratio_water** - Inland water rendering is made of two layers : one bottom layer of "X-Plane water" and one overlay layer of orthophoto with constant level of transparency applied. The parameter ratio_water (values between 0 and 1) determines how much transparency is applied to the orthophoto. At zero, the orthophoto is fully opaque and X-Plane water cannot be seen ; at 1 the orthophoto is fully transparent and only the X-Plane water is seen.
+* **overlay_lod** - Distance until which overlay imageries (that is orthophotos over water) are drawn. Lower distances have a positive impact on frame rate and VRAM usage, and IFR flyers will probably need a higher value than VFR ones.
+* **sea_texture_blur** - For layers of type "mask" in combined providers imageries, determines the extent (in meters) of the blur radius applied. This allows to smoothen some sea imageries where the wave or reflection pattern was too much present.
+* **normal_map_strength** - Orthophotos by essence already contain the part of the shading burned in (here by shading we mean the amount of reflected light in the camera direction as a function of the terrain slope, not the shadows). This option allows to tweak the normal coordinates of the mesh in the DSF to avoid "overshading", but it has side effects on the way X-Plane computes scenery shadows. Used to be 0.3 by default in earlier versions, the default is now 1 which means exact normals.
+* **terrain_casts_shadow** - If unset, the terrain itself will not cast (but still receive!) shadows. This option is only meaningful if scenery shadows are opted for in the X-Plane graphics settings.
+* **use_decal_on_terrain** - Terrain files for all but water triangles will contain the maquify_1_green_key.dcl decal directive. The effect is noticeable at very low altitude and helps to overcome the orthophoto blur at such levels. Can be slightly distracting at higher altitude.
+* **fill_nodata** - When set, the no_data values in the raster will be filled by a nearest neighbour algorithm. If unset, they are turned into zero (can be useful for rasters with no_data over the whole oceanic part or partial LIDAR data).
 
 ## Tiles collection and management window
 ![Tiles collection and management](https://github.com/shred86/Ortho4XP/assets/32663154/2c83cd8f-13ff-4d72-99f3-958551662c0b)
