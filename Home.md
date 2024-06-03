@@ -7,5 +7,5 @@ The [X-Plane WorldEditor Manual](https://developer.x-plane.com/manuals/wed/index
 For new users, the recommended order for reading this guide to quickly get setup and running is:
 
 1. [Installation](https://github.com/shred86/Ortho4XP/wiki/Installation)
-2. [Setting up Ortho4XP](https://github.com/shred86/Ortho4XP/wiki/Setting-up-Ortho4XP)
-3. [Creating tiles](https://github.com/shred86/Ortho4XP/wiki/Creating-Tiles)
+2. [Basic Setup](https://github.com/shred86/Ortho4XP/wiki/Setting-up-Ortho4XP)
+3. [Creating Tiles](https://github.com/shred86/Ortho4XP/wiki/Creating-Tiles)
