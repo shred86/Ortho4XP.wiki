@@ -1,4 +1,4 @@
-Ortho4XP builds the base mesh and ground texture using elevation data and orthophoto imagery from external providers that the user can choose. By default, elevation data is provided by Viewfinderspanorama and Bing orthophotos.   
+Ortho4XP builds the base mesh and ground texture using elevation data and orthophoto imagery from external providers that the user can choose. By default, elevation data is provided by Viewfinderspanorama and orthophotos are from Microsoft's Bing.   
 
 The X-Plane scenery system is divided up into thousands of 1x1 “tiles”. Reviewing the [“Anatomy of the X-Plane Scenery System”](https://developer.x-plane.com/manuals/wed/index.html#appendix:anatomyofthex-planescenerysystem) in the [X-Plane WorldEditor Manual](https://developer.x-plane.com/manuals/wed/index.html#introductionandsetup) can be helpful to understand the interaction between Ortho4XP and X-Plane.
 
