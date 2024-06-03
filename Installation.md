@@ -1,4 +1,4 @@
-[Download](https://github.com/shred86/Ortho4XP/archive/refs/heads/modified.zip) this repository and extract it to a preferred location on your computer and follow the instructions for your operation system below.
+[Download](https://github.com/shred86/Ortho4XP/archive/refs/heads/master.zip) this repository and extract it to a preferred location on your computer and follow the instructions for your operation system below.
 
 # Windows
 
