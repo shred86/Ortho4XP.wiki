@@ -1,8 +1,4 @@
-There's varying techniques on how to work with Ortho4XP but the intent of this page is to give new users some examples to get started.
-
-# Build tiles that use orthophoto imagery
-
-This is an example for a user that simply wants to use orthophoto imagery for a particular area.
+There's varying techniques on how to work with Ortho4XP but the intent of this page is give some examples.
 
 # Use higher zoom level orthophotos near airports
 
