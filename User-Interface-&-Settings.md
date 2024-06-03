@@ -24,10 +24,6 @@ The three gray rectangles below the build options provide a progress bar for the
 
 The Ortho4XP Config window is where you can set configuration options globally and for each individual tile.
 
-Ortho4XP has default global configuration settings it will use but these can be modified in this window. If a setting is modified, select "Write App Cfg" to save these changes which will be stored in a global configuration file called "Ortho4XP.cfg", located in the base Ortho4XP directory. These global configuration settings are automatically loaded when Ortho4XP is launched.
-
-Each tile also has its own configuration file (e.g. Ortho4XP_+36-115.cfg) located in its respective tile folder (e.g. zOrtho4XP_+36-115). These configuration files are based on the global configuration when they're first created. They are created when either the "Write Tile Cfg" button is selected in the Ortho4XP Config window or "Build Imagery/DSF" button is selected (building the tile). If the configuration already exists, it will be overridden. The tile configuration files not only contain settings that appear in the Ortho4XP config window but are also where zones are saved when customizing the imagery zoom level for an individual tile. These individual tile configurations are not loaded when a tile is selected and must be loaded manually using the “Load Tile Cfg” button and then clicking “Apply”.
-
 ## Tiles collection and management window
 ![Tiles collection and management](https://github.com/shred86/Ortho4XP/assets/32663154/2c83cd8f-13ff-4d72-99f3-958551662c0b)
 
