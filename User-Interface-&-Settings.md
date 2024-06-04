@@ -91,16 +91,52 @@ The Ortho4XP Config window is where you can set configuration options globally a
 * **ovl_exclude_pol** - Indices of polygon types which one would like to left aside in the extraction of overlays. The list of these indices in front of their name can be obtained by running the "extract overlay" process with verbosity = 2 (skip facades that can be numerous) or 3. Index 0 corresponds to beaches in Global and HD sceneries. Strings can be used in places of indices, in that case any polygon_def that contains that string is excluded, and the string can begin with a ! to invert the matching. As an exmaple, ["!.for"] would exclude everything but forests.
 * **ovl_exclude_net** - Indices of road types which one would like to left aside in the extraction of overlays. The list of these indices is can be in the roads.net file within X-Plane Resources, but some sceneries use their own corresponding net definition file. Powerlines have index 22001 in XP11 roads.net default file.
 
-Load Tile Cfg - Load the current/active tile configuration file.
-Write Tile Cfg - Save the current/active tile configuration file.
-Reload App Cfg - Reload the global configuration file.
-Write App Cfg - Save the global configuration file.
-Apply - Apply any changed settings to include any loaded configuration files.
-Exit - Close the Ortho4XP config window.
+* **Load Tile Cfg** - Load the current/active tile configuration file.
+* **Write Tile Cfg** - Save the current/active tile configuration file.
+* **Reload App Cfg** - Reload the global configuration file.
+* **Write App Cfg** - Save the global configuration file.
+* **Apply** - Apply any changed settings to include any loaded configuration files.
+* **Exit** - Close the Ortho4XP config window.
 
 # Tiles collection and management window
 ![Tiles collection and management](https://github.com/shred86/Ortho4XP/assets/32663154/2c83cd8f-13ff-4d72-99f3-958551662c0b)
 
+**Active tile**
+Displays the coordinates of the currently selected/active tile.
+
+**Erased cached data**
+* **OSM data** - Deletes cached OpenStreetMaps data.
+* **Mask data** - Deletes mask data.
+* **Jpeg imagery** - Deletes orthophoto imagery.
+* **Tile (whole)** - Deletes the entire tile.
+* **Tile (textures)** - Deletes only the texture for the tile.
+
+**Batch build tiles**
+* **Assemble vector data** - Specifies to assemble vector data during a batch build
+* **Triangulate 3D mesh** - Specifies to triangulate 3D mesh during a batch build.
+* **Draw water masks** - Specifies to draw water masks during a batch build.
+* **Build imagery/DSF** - Specifies to build imagery/DSF during a batch build.
+* **Extract overlays** - Specifies to extract overlays during a batch build.
+* **Read per tile cfg** - Specifies to use the specific tile configuration file during a batch build. This should be used if any Ortho4XP Config settings or custom zoom levels were defined for tiles.
+* **Batch Build** - Start the batch build.
+* **Refresh** - Refresh the window.
+* **Exit** - Close the Tiles collection and management window.
 
 # Preview custom zoomlevels window
 ![Preview custom zoomlevels](https://github.com/shred86/Ortho4XP/assets/32663154/ba896024-3795-4ade-a478-6c462d7e8195)
+
+**Preview params**
+* **Source** - Set the imagery source for previewing.
+* **Zoomlevel** - Set the zoom level for previewing.
+
+**Zone params**
+* **Source** - Specify the imagery source to be used for a custom ZL placement.
+* **ZL** - Specify the zoom level to be used for a custom ZL placement.
+* **Approx. Add. Size** - Estimated size of the custom ZL level placements.
+* **Save zone** - 
+* **Delete ZL zone** - 
+* **Make GeoTiffs** - 
+* **Extract Mesh** - 
+* **Apply** - Apply the tile modifications.
+* **Reset** - Erase all tile modifications.
+* **Exit** - Close the Preview / Custom zoomlevels window.
