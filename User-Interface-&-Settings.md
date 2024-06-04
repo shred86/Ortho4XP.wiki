@@ -1,4 +1,4 @@
-## Main window
+# Main window
 ![Main Screen](https://github.com/shred86/Ortho4XP/assets/32663154/b4dda651-9ae7-48af-a13d-b9e91188e001)
 
 The main window is what the user is presented when Ortho4XP is launched. 
@@ -19,7 +19,7 @@ The main window is what the user is presented when Ortho4XP is launched.
 
 The three gray rectangles below the build options provide a progress bar for the build process. The blank white area is where text output is provided for the build process.
 
-## Ortho4XP Config window
+# Ortho4XP Config window
 ![Ortho4XP Config](https://github.com/shred86/Ortho4XP/assets/32663154/78919213-8176-4742-b85e-97fa0cd6ccef)
 
 The Ortho4XP Config window is where you can set configuration options globally and for each individual tile. Clicking a setting name will provide information on that specific setting. That same information is provided below for reference.
@@ -98,9 +98,9 @@ Write App Cfg - Save the global configuration file.
 Apply - Apply any changed settings to include any loaded configuration files.
 Exit - Close the Ortho4XP config window.
 
-## Tiles collection and management window
+# Tiles collection and management window
 ![Tiles collection and management](https://github.com/shred86/Ortho4XP/assets/32663154/2c83cd8f-13ff-4d72-99f3-958551662c0b)
 
 
-## Preview custom zoomlevels window
+# Preview custom zoomlevels window
 ![Preview custom zoomlevels](https://github.com/shred86/Ortho4XP/assets/32663154/ba896024-3795-4ade-a478-6c462d7e8195)
