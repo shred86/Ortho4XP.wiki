@@ -12,11 +12,10 @@ The main window is what the user is presented when Ortho4XP is launched.
 * **Tiles collection and management (earth icon)** – Opens the “Tiles collection and management window”
 * **Stop (hand icon)** – Stops/aborts the build process.
 * **Close (power button icon)** – Closes Ortho4XP (recommended way to close the application to prevent issues such as corrupt images).
-* **Assemble Vector data** -  First step in Ortho4XP tile build process for the selected/active tile.
-* **Triangulate 3D mesh** – Second step in Ortho4XP tile build process for the selected/active tile.
+* **Assemble Vector data** -  First step in Ortho4XP tile build process for the selected/active tile. This will create the "Data+XX-XXX.alt", "Data+XX-XXX.apt", "Data+XX-XXX.node" and "Data+XX-XXX.poly" files in the tile folder.
+* **Triangulate 3D mesh** – Second step in Ortho4XP tile build process for the selected/active tile. This will create the "Data+XX-XXX.mesh" file in the tile folder.
 * **Draw Water Masks** – Third step in the Ortho4XP tile build process for the selected/active tile.
-* **Build Imagery/DSF** – Final step in the Ortho4XP tile build process that builds imagery (.dds format) and tile (.dsf format) that X-Plane uses. This will create the individual tile folders (e.g. “zOrtho4XP_+47-123”) within the base folder you specified. 
-
+* **Build Imagery/DSF** – Final step in the Ortho4XP tile build process that builds imagery (.dds format) and tile (.dsf format) that X-Plane uses. This will create the individual tile folder (e.g. “zOrtho4XP_+47-123”) and the Earth nav data, terrain and texture sub-directories. Additionally, this step creates the tile configuration file.
 The three gray rectangles below the build options provide a progress bar for the build process. The blank white area is where text output is provided for the build process.
 
 # Ortho4XP Config window
@@ -106,11 +105,11 @@ This window allows users to select/change the current active tile, erase cached 
 * Displays the coordinates of the currently selected/active tile.
 
 **Erased cached data**
-* **OSM data** - Deletes cached OpenStreetMaps data.
-* **Mask data** - Deletes mask data.
-* **Jpeg imagery** - Deletes orthophoto imagery.
-* **Tile (whole)** - Deletes the entire tile.
-* **Tile (textures)** - Deletes only the texture for the tile.
+* **OSM data** - Deletes cached OpenStreetMaps (OSM) for the active tile.
+* **Mask data** - Deletes mask data for the active tile.
+* **Jpeg imagery** - Deletes orthophoto imagery for the active tile.
+* **Tile (whole)** - Deletes the entire active tile.
+* **Tile (textures)** - Deletes only the textures for the active tile.
 
 **Batch build tiles**
 * **Assemble vector data** - Specifies to assemble vector data during a batch build
