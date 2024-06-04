@@ -1,7 +1,7 @@
 # Main window
 ![Main Screen](https://github.com/shred86/Ortho4XP/assets/32663154/b4dda651-9ae7-48af-a13d-b9e91188e001)
 
-The main window is what the user is presented when Ortho4XP is launched. 
+The main window is what the user is presented when Ortho4XP is launched.
 
 * **Latitude/Longitude** - Coordinates of the currently selected/active tile which is referenced by its southwestern most corner.
 * **Imagery** – Image source used for building tiles.
@@ -100,6 +100,7 @@ The Ortho4XP Config window is where you can set configuration options globally a
 
 # Tiles collection and management window
 ![Tiles collection and management](https://github.com/shred86/Ortho4XP/assets/32663154/2c83cd8f-13ff-4d72-99f3-958551662c0b)
+This window allows users to select/change the current active tile, erase cached data and build multiple times at once (batch build). It is also used to create symlinks to the X-Plane Global Scenery directory. More information on symlinks can be found in the [Basic Setup: Storage section](https://github.com/shred86/Ortho4XP/wiki/Basic-Setup#storage).
 
 **Active tile**
 * Displays the coordinates of the currently selected/active tile.
@@ -124,6 +125,7 @@ The Ortho4XP Config window is where you can set configuration options globally a
 
 # Preview custom zoomlevels window
 ![Preview custom zoomlevels](https://github.com/shred86/Ortho4XP/assets/32663154/ba896024-3795-4ade-a478-6c462d7e8195)
+This window is used to specify customized source and/or zoom levels for a tile.
 
 **Preview params**
 * **Source** - Set the imagery source for previewing.
