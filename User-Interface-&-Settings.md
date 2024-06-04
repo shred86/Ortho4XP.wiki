@@ -102,7 +102,7 @@ The Ortho4XP Config window is where you can set configuration options globally a
 ![Tiles collection and management](https://github.com/shred86/Ortho4XP/assets/32663154/2c83cd8f-13ff-4d72-99f3-958551662c0b)
 
 **Active tile**
-Displays the coordinates of the currently selected/active tile.
+* Displays the coordinates of the currently selected/active tile.
 
 **Erased cached data**
 * **OSM data** - Deletes cached OpenStreetMaps data.
