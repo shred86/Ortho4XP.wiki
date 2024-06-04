@@ -72,6 +72,32 @@ The Ortho4XP Config window is where you can set configuration options globally a
 * **use_decal_on_terrain** - Terrain files for all but water triangles will contain the maquify_1_green_key.dcl decal directive. The effect is noticeable at very low altitude and helps to overcome the orthophoto blur at such levels. Can be slightly distracting at higher altitude.
 * **fill_nodata** - When set, the no_data values in the raster will be filled by a nearest neighbour algorithm. If unset, they are turned into zero (can be useful for rasters with no_data over the whole oceanic part or partial LIDAR data).
 
+**Misc**
+* **custom_dem** - Path to an elevation data file to be used instead of the default Viewfinderpanoramas.org ones (J. de Ferranti). The raster must be in geopgraphical coordinates (EPSG:4326) but the extent need not match the tile boundary (requires Gdal). Regions of the tile that are not covered by the raster are mapped to zero altitude (can be useful for high resolution data over islands in particular).
+
+**Application**
+* **verbosity** - Verbosity determines the amount of information about the whole process which is printed on screen.  Critical errors, if any, are reported in all states as well as in the Log. Values above 1 are probably only useful for for debug purposes.
+* **cleaning_level** - Determines which temporary files are removed. Level 3 erases everything except the config and what is needed for X-Plane; Level 2 erases everything except what is needed to redo the current step only; Level 1 allows you to redo any prior step; Level 0 keeps every single file.
+* **overpass_server_choice** - The (country) of the Overpass OSM server used to grab vector data. It can be modified on the fly (as all _Application_ variables) in case of problem with a particular server.
+* **custom_scenery_dir** - Your X-Plane Custom Scenery. Used only for "1-click" creation (or deletion) of symbolic links from Ortho4XP tiles to there.
+* **custom_overlay_src** - The directory containing the sceneries with the overlays you would like to extract. You need to select the level of directory just _ABOVE_ Earth nav data.
+* **skip_downloads** - Will only build the DSF and TER files but not the textures (neither download nor convert). This could be useful in cases where imagery cannot be shared.
+* **skip_converts** - Imagery will be downloaded but not converted from jpg to dds. Some user prefer to postprocess imagery with third party softwares prior to the dds conversion. In that case Step 3 needs to be run a second time after the retouch work.
+* **max_convert_slots** - Number of parallel threads for dds conversion. Should be mainly dictated by the number of cores in your CPU.
+* **check_tms_response** - When set, internal server errors (HTTP [500] and the likes) yields new requests, if not a white texture is used in place.
+* **http_timeout** - Delay before we decide that a http request is timed out.
+* **max_connect_retries** - How much times do we try again after a failed connection for imagery request. Only used if check_tms_response is set to True.
+* **max_baddata_retries** - How much times do we try again after an internal server error for an imagery request. Only used if check_tms_response is set to True.
+* **ovl_exclude_pol** - Indices of polygon types which one would like to left aside in the extraction of overlays. The list of these indices in front of their name can be obtained by running the "extract overlay" process with verbosity = 2 (skip facades that can be numerous) or 3. Index 0 corresponds to beaches in Global and HD sceneries. Strings can be used in places of indices, in that case any polygon_def that contains that string is excluded, and the string can begin with a ! to invert the matching. As an exmaple, ["!.for"] would exclude everything but forests.
+* **ovl_exclude_net** - Indices of road types which one would like to left aside in the extraction of overlays. The list of these indices is can be in the roads.net file within X-Plane Resources, but some sceneries use their own corresponding net definition file. Powerlines have index 22001 in XP11 roads.net default file.
+
+Load Tile Cfg - Load the current/active tile configuration file.
+Write Tile Cfg - Save the current/active tile configuration file.
+Reload App Cfg - Reload the global configuration file.
+Write App Cfg - Save the global configuration file.
+Apply - Apply any changed settings to include any loaded configuration files.
+Exit - Close the Ortho4XP config window.
+
 ## Tiles collection and management window
 ![Tiles collection and management](https://github.com/shred86/Ortho4XP/assets/32663154/2c83cd8f-13ff-4d72-99f3-958551662c0b)
 
