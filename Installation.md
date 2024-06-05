@@ -2,13 +2,11 @@
 
 # Windows
 
-**.bat scripts are currently being worked on so these steps will not work.**
-
 1. Download and install [Python 3.12.3](https://www.python.org/downloads/release/python-3123/). Use the "Customize installation" option and make sure "pip" and "tcl/tk and IDLE" are selected on the Optional Features page and "Add python to environmental variables" is selected on the following page.
 
-2. Run the installation script by opening `install_win.bat`
+2. Run the installation script by opening `install_windows.bat`
 
-3. Launch Ortho4XP using `start_win.bat`
+3. Launch Ortho4XP using `start_windows.bat`
 
 # Linux
 
