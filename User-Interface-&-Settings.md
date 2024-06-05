@@ -80,6 +80,9 @@ The Ortho4XP Config window is where you can set configuration options globally a
 * **overpass_server_choice** - The (country) of the Overpass OSM server used to grab vector data. It can be modified on the fly (as all _Application_ variables) in case of problem with a particular server.
 * **custom_scenery_dir** - Your X-Plane Custom Scenery. Used only for "1-click" creation (or deletion) of symbolic links from Ortho4XP tiles to there.
 * **custom_overlay_src** - The directory containing the sceneries with the overlays you would like to extract. You need to select the level of directory just _ABOVE_ Earth nav data.
+
+_Note: This forked version includes an additional custom_overlay_src_alternate option to specify a second source for overlays._
+
 * **skip_downloads** - Will only build the DSF and TER files but not the textures (neither download nor convert). This could be useful in cases where imagery cannot be shared.
 * **skip_converts** - Imagery will be downloaded but not converted from jpg to dds. Some user prefer to postprocess imagery with third party softwares prior to the dds conversion. In that case Step 3 needs to be run a second time after the retouch work.
 * **max_convert_slots** - Number of parallel threads for dds conversion. Should be mainly dictated by the number of cores in your CPU.
