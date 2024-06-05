@@ -4,7 +4,7 @@ Ortho4XP is a tool developed in the Python programming language which utilizes s
 Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP.
 
 ## Ortho4XP 1.4 (forked)
-* Windows 11 (x86): [Download](https://drive.google.com/file/d/1e1g_Wr0H3JVPUvHhTgSEL6MIXfwISKbi/view?usp=share_link)
+* Windows 11 (x86): [Download](https://drive.google.com/file/d/1hJdAybo8HpPtwYEhH4jJHYfpd5oexs6m/view?usp=share_link)
 * macOS (ARM/M-series): [Download](https://drive.google.com/file/d/17op6AsXUyIoQjx0bvKaHtLEQZdW_DGaJ/view?usp=share_link)
 * macOS (x86/Intel): Not yet available
 * Linux (x86): Not yet available
