@@ -5,8 +5,8 @@ Download the version specific for your operating system and architecture. The do
 
 ## Ortho4XP 1.4 (forked)
 * Windows 11 (x86): [Download](https://drive.google.com/file/d/1e1g_Wr0H3JVPUvHhTgSEL6MIXfwISKbi/view?usp=share_link)
-* macOS (M-series, ARM): [Download](https://drive.google.com/file/d/17op6AsXUyIoQjx0bvKaHtLEQZdW_DGaJ/view?usp=share_link)
-* macOS (Intel, x86): Not yet available
+* macOS (ARM/M-series): [Download](https://drive.google.com/file/d/17op6AsXUyIoQjx0bvKaHtLEQZdW_DGaJ/view?usp=share_link)
+* macOS (x86/Intel): Not yet available
 * Linux (x86): Not yet available
 
 
