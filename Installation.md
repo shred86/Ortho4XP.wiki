@@ -16,8 +16,6 @@ Not yet updated.
 
 1. Open Terminal and navigate to the Ortho4XP directory. A simple way to do this is hold the Control key and mouse click (or just "right click") the Ortho4XP folder, select "Services" -> "New Terminal at Folder". The additional steps are Terminal commands.
 
-2. Install Command Line Tools (CLT) for Xcode: ```xcode-select --install```
-
 2. Install the [Homebrew package manager](https://brew.sh):
 ```/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"```
 
