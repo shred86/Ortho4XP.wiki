@@ -13,7 +13,7 @@ Download the version specific for your operating system and architecture. The do
 
 # Manual setup
 
-[Download](https://github.com/shred86/Ortho4XP/archive/refs/heads/dev.zip) this repository and extract it to a preferred location on your computer and follow the instructions for your operation system below.
+[Download](https://github.com/shred86/Ortho4XP/archive/refs/heads/master.zip) this repository and extract it to a preferred location on your computer and follow the instructions for your operation system below.
 
 ## Windows
 
