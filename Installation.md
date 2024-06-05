@@ -9,7 +9,7 @@ Download the version specific for your operating system and architecture. The do
 * macOS (x86/Intel): Not yet available
 * Linux (x86): Not yet available
 
-
+Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time you open Ortho4XP, it can take up to 10-20 seconds before you see the main interface appear.
 
 # Manual setup
 
