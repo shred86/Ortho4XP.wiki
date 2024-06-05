@@ -2,7 +2,7 @@ There are a number of ways to use customize Ortho4XP but this section will provi
 
 # Global configuration file
 
-The global configuration file contains application settings and default settings used for building tiles. All of the settings can be viewed and modified in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#ortho4xp-config-window). Currently, the `custom_dem` and `fill_nodata` settings are not saved to the global configuration file, so each time you launch Ortho4XP, they will likely not be correct if previously modified. The `custom_dem` field is empty but Ortho4XP will default to "Viewfinderspanorama" and the `fill_nodata` defaults to True.
+The global configuration file contains application settings and default settings used for building tiles. All of the settings can be viewed and modified in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#ortho4xp-config-window).
 
 # Tile configuration files
 
