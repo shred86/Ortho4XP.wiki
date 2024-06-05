@@ -14,6 +14,6 @@ This is due to a server issue of the orthophoto provider. Delete the orthophotos
 
 ## Why are my custom tile changes missing (e.g. custom ZLs)?
 
-As explained in the [Beyond basics: Tile configuration file section](https://github.com/shred86/Ortho4XP/wiki/Beyond-Basics#tile-configuration-files), the tile configuration file does not automatically load. Try loading the tile configuration file by using the "Load Tile Cfg" button in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#ortho4xp-config-window).
+As explained in the [Beyond basics: Tile configuration file section](https://github.com/shred86/Ortho4XP/wiki/Beyond-Basics#tile-configuration-files), the tile configuration file does not automatically load. Try loading the tile configuration file by using the "Load Tile Cfg" button in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#ortho4xp-config-window) and selecting "Apply".
 
 Another reason might be that the configuration file was accidentally overridden. This can happen if the tile was rebuilt before the tile configuration was loaded (single tile) or the "Read per tile cfg" option was not selected (batch build).
