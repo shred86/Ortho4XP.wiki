@@ -4,7 +4,7 @@ Ortho4XP is a tool developed in the Python programming language which utilizes s
 Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP.
 
 ## Ortho4XP 1.4 (forked)
-* Windows 11 (x86): Not yet available
+* Windows 11 (x86): [Download](https://drive.google.com/file/d/1e1g_Wr0H3JVPUvHhTgSEL6MIXfwISKbi/view?usp=share_link)
 * macOS (M-series, ARM): [Download](https://drive.google.com/file/d/17op6AsXUyIoQjx0bvKaHtLEQZdW_DGaJ/view?usp=share_link)
 * macOS (Intel, x86): Not yet available
 * Linux (x86): Not yet available
@@ -15,7 +15,7 @@ Download the version specific for your operating system and architecture. The do
 
 [Download](https://github.com/shred86/Ortho4XP/archive/refs/heads/dev.zip) this repository and extract it to a preferred location on your computer and follow the instructions for your operation system below.
 
-# Windows
+## Windows
 
 1. Download and install [Python 3.12.3](https://www.python.org/downloads/release/python-3123/). Use the "Customize installation" option and make sure "pip" and "tcl/tk and IDLE" are selected on the Optional Features page and "Add python to environmental variables" is selected on the following page.
 
@@ -23,11 +23,11 @@ Download the version specific for your operating system and architecture. The do
 
 3. Launch Ortho4XP using `start_windows.bat`
 
-# Linux
+## Linux
 
 Not yet updated.
 
-# macOS
+## macOS
 
 1. Open Terminal and navigate to the Ortho4XP directory. A simple way to do this is hold the Control key and mouse click (or just "right click") the Ortho4XP folder, select "Services" -> "New Terminal at Folder". The additional steps are Terminal commands.
 
