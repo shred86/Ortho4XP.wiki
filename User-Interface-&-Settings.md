@@ -39,13 +39,13 @@ The Ortho4XP Config window is where you can set configuration options globally a
 * **curvature_tol** - This parameter is intrinsically linked the mesh final density. Mesh refinement is mostly based on curvature computations on the elevation data (the exact decision rule can be found in _ triunsuitable() _ in Utils/Triangle4XP.c). A higher curvature tolerance yields fewer triangles.
 * **apt_curv_tol** - If smaller, it supersedes curvature_tol over airports neighbourhoods.
 * **apt_curv_ext** - Extent (in km) around the airports where apt_curv_tol applies.
-* ** coast_curv_tol** - If smaller, it supersedes curvature_tol along the coastline.
-* ** coast_curv_ext** - Extent (in km) around the coastline where coast_curv_tol applies.
-* ** limit_tris** - If non zero, approx upper bound _in millions_ on the number of final triangles in the mesh. Note: When 0 we impose a hard limit of 5M, to keep X-Plane comfortable. For high resolution DEMS you _should_ use it.
-* ** min_angle** - The mesh algorithm will try to not have mesh triangles with (smallest for water / second smallest for regular land) angle less than the value (in deg) of min_angle.
-* ** sea_smoothing_mode** - Zero means that all nodes of sea triangles are set to zero elevation. With mean, some kind of smoothing occurs (triangles are levelled one at a time to their mean elevation), None (a value mostly appropriate for DEM resolution of 10m and less), positive altitudes of sea nodes are kept intact, only negative ones are brought back to zero, this avoids to create unrealistic vertical cliffs if the coastline vector data was lower res.
-* ** water_smoothing** - Number of smoothing passes over all inland water triangles (sequentially set to their mean elevation).
-* ** iterate** - Allows to refine a mesh using higher resolution elevation data of local scope only (requires Gdal), typically LIDAR data. Having an iterate number is handy to go backward one step when some choice of parameters needs to be revised. REQUIRES cleaning_level=0.
+* **coast_curv_tol** - If smaller, it supersedes curvature_tol along the coastline.
+* **coast_curv_ext** - Extent (in km) around the coastline where coast_curv_tol applies.
+* **limit_tris** - If non zero, approx upper bound _in millions_ on the number of final triangles in the mesh. Note: When 0 we impose a hard limit of 5M, to keep X-Plane comfortable. For high resolution DEMS you _should_ use it.
+* **min_angle** - The mesh algorithm will try to not have mesh triangles with (smallest for water / second smallest for regular land) angle less than the value (in deg) of min_angle.
+* **sea_smoothing_mode** - Zero means that all nodes of sea triangles are set to zero elevation. With mean, some kind of smoothing occurs (triangles are levelled one at a time to their mean elevation), None (a value mostly appropriate for DEM resolution of 10m and less), positive altitudes of sea nodes are kept intact, only negative ones are brought back to zero, this avoids to create unrealistic vertical cliffs if the coastline vector data was lower res.
+* **water_smoothing** - Number of smoothing passes over all inland water triangles (sequentially set to their mean elevation).
+* **iterate** - Allows to refine a mesh using higher resolution elevation data of local scope only (requires Gdal), typically LIDAR data. Having an iterate number is handy to go backward one step when some choice of parameters needs to be revised. REQUIRES cleaning_level=0.
 
 **Masks**
 * **mask_zl** - The zoomlevel at which the (sea) water masks are built. Masks are used for alpha channel, and this channel usually requires less resolution than the RGB ones, the reason for this (VRAM saving) parameter. If the coastline and elevation data are very detailed, it might be interesting to lift this parameter up so that the masks can reproduce this complexity.
