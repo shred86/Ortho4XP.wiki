@@ -9,7 +9,14 @@ Download the version specific for your operating system and architecture. The do
 * macOS (x86/Intel): Not yet available
 * Linux (x86): Not yet available
 
-Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time you open Ortho4XP, it can take up to 10-20 seconds before you see the main interface appear.
+Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time Ortho4XP is opened, it can take up to 10-20 seconds before you see the main interface appear.
+
+## Additional steps for macOS
+Before launching Ortho4XP, macOS users will have to remove macOS security restrictions on application and its dependencies.
+1. Open a Terminal window and browse to your Ortho4XP folder:
+`cd /path/to/Ortho4XP`
+
+1. Run the following which will take about a minute: `xattr -dr com.apple.quarantine *`
 
 # Manual setup
 
