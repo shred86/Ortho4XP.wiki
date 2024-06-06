@@ -8,4 +8,3 @@ For new users, the recommended order for reading this guide to quickly get setup
 
 1. [Installation](https://github.com/shred86/Ortho4XP/wiki/Installation)
 2. [Basic Setup](https://github.com/shred86/Ortho4XP/wiki/Basic-setup)
-3. [Creating Tiles](https://github.com/shred86/Ortho4XP/wiki/Creating-Tiles)
