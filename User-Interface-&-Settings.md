@@ -11,7 +11,7 @@ The main window is what the user is presented when Ortho4XP is launched.
 * **Preview / Custom zoomlevels (magnifying glass icon)** – Opens the Preview / Custom zoomlevels window.
 * **Tiles collection and management (earth icon)** – Opens the “Tiles collection and management window”
 * **Stop (hand icon)** – Stops/aborts the build process.
-* **Close (power button icon)** – Closes Ortho4XP (recommended way to close the application to prevent issues such as corrupt images).
+* **Close (power button icon)** – Closes Ortho4XP. The benefit of using this button to close Ortho4XP is that your selected/active tile coordinates, imagery source and zoom level are saved to `.last_gui_params.txt` which is referenced when you open Ortho4XP.
 * **Assemble Vector data** -  First step in Ortho4XP tile build process for the selected/active tile. This will create the "Data+XX-XXX.alt", "Data+XX-XXX.apt", "Data+XX-XXX.node" and "Data+XX-XXX.poly" files in the tile folder.
 * **Triangulate 3D mesh** – Second step in Ortho4XP tile build process for the selected/active tile. This will create the "Data+XX-XXX.mesh" file in the tile folder.
 * **Draw Water Masks** – Third step in the Ortho4XP tile build process for the selected/active tile.
