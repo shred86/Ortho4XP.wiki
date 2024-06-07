@@ -9,13 +9,14 @@ The following arguments were used with PyInstaller to build the package (macOS e
 ```
 pyinstaller --noconfirm \
     --paths=:src \
-    --add-data="./Utils:./Utils" \
-    --add-data="./Extents:./Extents" \
-    --add-data="./Filters:./Filters" \
-    --add-data="./Licence:./Licence" \
-    --add-data="./Patches:./Patches" \
-    --add-data="./Previews:./Previews" \
-    --add-data="./Providers:./Providers" \
+    --add-data="./Utils:./Ortho4XP_Data/Utils" \
+    --add-data="./Extents:./Ortho4XP_Data/Extents" \
+    --add-data="./Filters:./Ortho4XP_Data/Filters" \
+    --add-data="./Licence:./Ortho4XP_Data/Licence" \
+    --add-data="./Patches:./Ortho4XP_Data/Patches" \
+    --add-data="./Previews:./Ortho4XP_Data/Previews" \
+    --add-data="./Providers:./Ortho4XP_Data/Providers" \
+    --add-data="community_server.txt:./Ortho4XP_Data/" \
     --hidden-import=PIL \
     Ortho4XP.py
 ```
