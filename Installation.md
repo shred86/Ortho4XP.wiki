@@ -1,13 +1,13 @@
 Ortho4XP is a tool developed in the Python programming language which utilizes several different dependencies. Using [PyInstaller](https://pyinstaller.org/en/stable/), everything has been bundled into a package allowing users to simply download and run the application without any additional setup.
 
 # Recommended setup
-Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP.
+Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP. The data for Ortho4XP is located in `/_internal/Ortho4XP_Data/`.
 
 ## Ortho4XP 1.4 (forked)
 * Windows 11 (x86): [Download](https://drive.google.com/file/d/1hJdAybo8HpPtwYEhH4jJHYfpd5oexs6m/view?usp=share_link)
 * macOS (ARM/M-series): [Download](https://drive.google.com/file/d/17op6AsXUyIoQjx0bvKaHtLEQZdW_DGaJ/view?usp=share_link)
 * macOS (x86/Intel): Not yet available
-* Linux (x86): Not yet available
+* Linux (x86): [Download](https://drive.google.com/file/d/1EaI4bSyXYlF6z0ooJ22h_MuspGW10VAZ/view?usp=share_link)
 
 Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time Ortho4XP is opened, it can take up to 10-20 seconds before you see the main interface appear.
 
