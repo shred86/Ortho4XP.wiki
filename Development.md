@@ -4,7 +4,9 @@ The purpose of this page is to provide notes for users interested in modifying o
 
 [PyInstaller](https://pyinstaller.org/en/stable/) is used to bundle Ortho4XP its dependencies into a single package allowing a user to run Ortho4XP without any additional setup.
 
-The following arguments were used with PyInstaller to build the package (macOS example):
+The following arguments were used with PyInstaller to build the package:
+
+macOS:
 
 ```
 pyinstaller --noconfirm \
@@ -18,6 +20,23 @@ pyinstaller --noconfirm \
     --add-data="./Providers:./Ortho4XP_Data/Providers" \
     --add-data="community_server.txt:./Ortho4XP_Data/" \
     --hidden-import=PIL \
+    Ortho4XP.py
+```
+
+Linux (Debian):
+
+```
+pyinstaller --noconfirm \
+    --paths=:src \
+    --add-data="./Utils:./Ortho4XP_Data/Utils" \
+    --add-data="./Extents:./Ortho4XP_Data/Extents" \
+    --add-data="./Filters:./Ortho4XP_Data/Filters" \
+    --add-data="./Licence:./Ortho4XP_Data/Licence" \
+    --add-data="./Patches:./Ortho4XP_Data/Patches" \
+    --add-data="./Previews:./Ortho4XP_Data/Previews" \
+    --add-data="./Providers:./Ortho4XP_Data/Providers" \
+    --add-data="community_server.txt:./Ortho4XP_Data/" \
+    --collect-all=PIL \
     Ortho4XP.py
 ```
 
