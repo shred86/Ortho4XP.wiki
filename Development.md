@@ -58,9 +58,9 @@ _Note: Using `-collect-all` was required to use on Linux or the map would not lo
 
 When building the package on Windows, it has to be accomplished outside of a Python virtual environment (if used).
 
-When building the package on macOS or Linux, it can be accomplished either outside or inside of a Python virtual environment
+When building the package on macOS or Linux, it can be accomplished either outside or inside of a Python virtual environment.
 
-An additional step is required to get GDAL to work. Once the Ortho4XP package is built, copy the *.so files from your venv site-packages, `/Users/user_name/Projects/Ortho4XP/venv/lib/python3.12/site-packages/osgeo` and replace the ones in the package `dist/Ortho4XP/_internal/osgeo` folder. It's unknown at this time as to why this is required but was the only way to get GDAL to work properly.
+For macOS, an additional step is required to get GDAL to work. Once the Ortho4XP package is built, copy the *.so files from your venv site-packages, `/Users/user_name/Projects/Ortho4XP/venv/lib/python3.12/site-packages/osgeo` and replace the ones in the package `dist/Ortho4XP/_internal/osgeo` folder. It's unknown at this time as to why this is required but was the only way to get GDAL to work properly.
 
 Since each package is specific to the operating system and architecture, unnecessary files can be deleted before distribution to reduce file size. The current files that are being removed:
 * The `win`, `mac` and/or `lin` folder inside the `Ortho4XP/Utils` directory, depending on which platform it's being built for.
