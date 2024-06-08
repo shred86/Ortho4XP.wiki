@@ -50,11 +50,12 @@ pyinstaller --noconfirm \
     --add-data="./Previews:./Ortho4XP_Data/Previews" \
     --add-data="./Providers:./Ortho4XP_Data/Providers" \
     --add-data="community_server.txt:./Ortho4XP_Data/" \
-    --collect-all=PIL \
+    --hidden-import=PIL \
+    --collect-submodules=PIL \
     Ortho4XP.py
 ```
 
-_Note: Using `-collect-all` was required to use on Linux or the map would not load in the Tile and management window._
+_Note: Using `-collect-submodules` is required for Linux which pulls in an additional file `_imagingmorph.cpython-312-x86_64-linux-gnu.so` into `_internal/PIL` during the build process. For some reason, this is required on Linux or the map will not load in the Tile and management window._
 
 When building the package on Windows, it has to be accomplished outside of a Python virtual environment (if used).
 
