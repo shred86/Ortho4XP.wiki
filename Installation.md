@@ -32,7 +32,13 @@ Before launching Ortho4XP, macOS users will have to remove macOS security restri
 
 ## Linux
 
-Not yet updated.
+Steps will vary depending on your Linux distribution and version. For Debian based distributions, you will need the following packages for setting up using Python 3.12. Ortho4XP can also run on older versions of Python 3:
+* python3.12 
+* python3.12-venv (optional) 
+* python3.12-tk
+* python3.12-dev
+* build-essential
+* libgdal-dev (tested with version 3.8.4 and 3.9.0)
 
 ## macOS
 
