@@ -1,5 +1,9 @@
 The purpose of this page is to provide notes for users interested in modifying or helping develop Ortho4XP.
 
+# Formatting
+
+With any new or revised functions and methods, [typing](https://docs.python.org/3/library/typing.html), [documentation strings](https://docs.python.org/3/tutorial/controlflow.html#tut-docstrings) and [Black](https://black.readthedocs.io/en/stable/index.html) formatting is being used.
+
 # Using PyInstaller
 
 [PyInstaller](https://pyinstaller.org/en/stable/) is used to bundle Ortho4XP its dependencies into a single package allowing a user to run Ortho4XP without any additional setup.
