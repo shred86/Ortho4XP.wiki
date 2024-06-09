@@ -48,7 +48,7 @@ Building tiles can be accomplished individually or as a batch. For first time us
 
 There's a couple steps that need to be accomplished to make everything work correctly with X-Plane.
 
-1. When Ortho4XP creates tiles, the extracted overlays are folder titled "yOrtho4XP_Overlays" is built which is located in the base Ortho4XP directory. Move or copy the "yOrtho4XP_Overlays" folder to X-Plane's Custom Scenery directory (e.g. `/Users/pilot/X-Plane 12/Custom Scenery`).
+1. When Ortho4XP creates tiles, the extracted overlays are folder titled "yOrtho4XP_Overlays" is built which is located in the base Ortho4XP directory (located in `_internal/Ortho4XP_Data/` for users running the pre-packaged version of Ortho4XP). Move or copy the "yOrtho4XP_Overlays" folder to X-Plane's Custom Scenery directory (e.g. `/Users/pilot/X-Plane 12/Custom Scenery`).
 
 2. When X-Plane is launched, the "Custom Scenery" directory is searched and if new scenery files are detected, they are added to the `scenery.ini` file located in that same directory. This file determines the order in which scenery is loaded/prioritized and will need to be adjusted for everything to load correctly. Launch X-Plane and after getting to the main menu, quit X-Plane and open the `scenery.ini` file located in X-Plane Custom Scenery directory. Several entries will be present but the ones that need to be moved are those the Ortho4XP produced overlay and tiles folders. Move the `SCENERY_PACK Custom Scenery/yOrtho4XP_Overlays/` and `SCENERY_PACK Custom Scenery/zOrtho4XP_+33-112/` to the bottom. For an X-Plane install with only the default U.S. scenery and no other scenery add-ons, the file should look like the picture below:
 
