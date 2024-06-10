@@ -3,7 +3,7 @@ Ortho4XP is a tool developed in the Python programming language which utilizes s
 # Recommended setup
 Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP. The data for Ortho4XP is located in `/_internal/Ortho4XP_Data/`.
 
-## Ortho4XP 1.4 (forked)
+## Ortho4XP 1.4.01 (forked)
 * Windows 11 (x86): [Download](https://drive.google.com/file/d/1ac23xar_YCkKVNoF2lgDp4YTABguhAsr/view?usp=share_link)
 * macOS (ARM/M-series): [Download](https://drive.google.com/file/d/1i3uTrIghylL69SJlFzWx84aaYadvoFfP/view?usp=share_link)
 * macOS (x86/Intel): Not yet available
@@ -17,6 +17,18 @@ Before launching Ortho4XP, macOS users will have to remove macOS security restri
 `cd /path/to/Ortho4XP`
 
 1. Run the following which can several minutes to complete: `xattr -dr com.apple.quarantine *`
+
+# Updating
+
+If using the packaged version above (recommended setup), new versions of this forked version of Ortho4XP can be updated by downloading the and replacing the Ortho4XP executable below.
+
+_Note: macOS users will have to remove the security restrictions again but only for the updated executable filing using: `xattr -dr com.apple.quarantine Ortho4XP`_ from the Ortho4XP folder.
+
+## Ortho4XP 1.4.01 Update
+* Windows 11 (x86): [Download](https://drive.google.com/file/d/1PRQVpd3CyC4Ah5Uc0PA140RkOQ-dfd4a/view?usp=share_link)
+* macOS (ARM/M-series): [Download](https://drive.google.com/file/d/1xerBUpSolJ361q_DEz9Fk23Bp9FMXDlK/view?usp=share_link)
+* macOS (x86/Intel): Not yet available
+* Linux (x86): [Download](https://drive.google.com/file/d/1Ka3sGTCfeAMaCYzX_T5hTfjeiMk-Q4YR/view?usp=share_link)
 
 # Manual setup
 
