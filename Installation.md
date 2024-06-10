@@ -3,11 +3,16 @@ Ortho4XP is a tool developed in the Python programming language which utilizes s
 # Recommended setup
 Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP. The data for Ortho4XP is located in `/_internal/Ortho4XP_Data/`.
 
-## Ortho4XP 1.4.01 (forked)
-* Windows 11 (x86): [Download](https://drive.google.com/file/d/1ac23xar_YCkKVNoF2lgDp4YTABguhAsr/view?usp=share_link)
-* macOS (ARM/M-series): [Download](https://drive.google.com/file/d/1i3uTrIghylL69SJlFzWx84aaYadvoFfP/view?usp=share_link)
-* macOS (x86/Intel): Not yet available
-* Linux (x86): [Download](https://drive.google.com/file/d/18IbjiGUNqaDmwCZXomOx0QPSz-mvMG-y/view?usp=share_link)
+If updating from a previous version, only the executable file is needed which can be downloaded using the link in the Update column. macOS users will have to reapply the additional steps mentioned below.
+
+## Download Links
+
+### Version 14.1.01
+| Operating System  | Architecture | Full Version | Update   |
+| ----------------- | ------------ | ------------ | -------- |
+| Windows 11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1ac23xar_YCkKVNoF2lgDp4YTABguhAsr/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1PRQVpd3CyC4Ah5Uc0PA140RkOQ-dfd4a/view?usp=share_link) |
+| macOS 14.5        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1i3uTrIghylL69SJlFzWx84aaYadvoFfP/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1xerBUpSolJ361q_DEz9Fk23Bp9FMXDlK/view?usp=share_link) |
+| Linux             | x86 64-bit   | [Download](https://drive.google.com/file/d/1WCTOaGo7ok0GgI2G7manj_yxzO9GTOF5/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1NhB8EZ9XKBthcr44ArduAn08Yo8SO5Wi/view?usp=share_link) |
 
 Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time Ortho4XP is opened, it can take up to 10-20 seconds before you see the main interface appear.
 
@@ -17,18 +22,6 @@ Before launching Ortho4XP, macOS users will have to remove macOS security restri
 `cd /path/to/Ortho4XP`
 
 1. Run the following which can several minutes to complete: `xattr -dr com.apple.quarantine *`
-
-# Updating
-
-If using the packaged version above (recommended setup), new versions of this forked version of Ortho4XP can be updated by downloading the and replacing the Ortho4XP executable below.
-
-_Note: macOS users will have to remove the security restrictions again but only for the updated executable filing using: `xattr -dr com.apple.quarantine Ortho4XP`_ from the Ortho4XP folder.
-
-## Ortho4XP 1.4.01 Update
-* Windows 11 (x86): [Download](https://drive.google.com/file/d/1PRQVpd3CyC4Ah5Uc0PA140RkOQ-dfd4a/view?usp=share_link)
-* macOS (ARM/M-series): [Download](https://drive.google.com/file/d/1xerBUpSolJ361q_DEz9Fk23Bp9FMXDlK/view?usp=share_link)
-* macOS (x86/Intel): Not yet available
-* Linux (x86): [Download](https://drive.google.com/file/d/1Ka3sGTCfeAMaCYzX_T5hTfjeiMk-Q4YR/view?usp=share_link)
 
 # Manual setup
 
