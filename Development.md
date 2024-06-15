@@ -71,3 +71,13 @@ Since each package is specific to the operating system and architecture, unneces
 * The `win`, `mac` and/or `lin` folder inside the `Ortho4XP/Utils` directory, depending on which platform it's being built for.
 * If building for Windows, removing the *.whl files that this forked version added in the `win` folder.
 * `Old` folder inside `Ortho4XP/Utils/mac` folder since they are unused.
+
+# Notes
+
+Data storage:
+* Global variables within the O4_Config_Utils.py module which are often accessed within that module by making use of `exec()`, `eval()` and `globals()`.
+* `self.v_` within O4_Config_Utils.py which is all of the Tkinter objects for widgets.
+* `self.v2_` within O4_Config_Utils.py which is the same as above except for the Global Config tab in the Ortho4XP Config window. This was added as a part of the config window update.
+
+Some imports appear unused within the IDE, but they are actually used at execution or runtime based on the use of `exec()` and `eval()`.
+
