@@ -79,5 +79,5 @@ Data storage:
 * Global variables within the O4_Config_Utils.py module which are often accessed within that module by making use of `exec()`, `eval()` and `globals()`.
 * `self.v_` within O4_Config_Utils.py which is all of the Tkinter objects for widgets.
 
-Some imports appear unused within the IDE, but they are actually used at execution or runtime based on the use of `exec()` and `eval()`.
+Some imports appear unused within the IDE, but they are actually used at run time based on the use of `exec()` and `eval()`.
 
