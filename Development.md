@@ -75,9 +75,9 @@ Since each package is specific to the operating system and architecture, unneces
 # Notes
 
 Data storage:
+* Two configuration files exist, one for each tile (e.g., Ortho4XP_+32-113.cfg) and a global one (Ortho4XP.cfg). The global config file is the default config file that is referenced to create tile config files. It also contains some application specific settings.
 * Global variables within the O4_Config_Utils.py module which are often accessed within that module by making use of `exec()`, `eval()` and `globals()`.
 * `self.v_` within O4_Config_Utils.py which is all of the Tkinter objects for widgets.
-* `self.v2_` within O4_Config_Utils.py which is the same as above except for the Global Config tab in the Ortho4XP Config window. This was added as a part of the config window update.
 
 Some imports appear unused within the IDE, but they are actually used at execution or runtime based on the use of `exec()` and `eval()`.
 
