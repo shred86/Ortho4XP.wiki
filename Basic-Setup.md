@@ -48,7 +48,7 @@ Building tiles can be accomplished individually or as a batch. For first time us
 
 3. On the left side of the same window under "Batch build tiles", select the top five options, "Assemble vector data", "Triangulate 3D mesh", "Draw water masks", "Build imagery/DSF" and "Extract overlays". Select "Batch Build" and text in the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window) output section should start appearing as the tiles are being built.
 
-4. The "Read per tile cfg" option can be used if any tiles have their own unique configuration file. In other words, if a tile has specific settings that differ from what is currently set in the Tiles Config tab and is desired to be used, this option must be selected.
+4. The "Read per tile cfg" option can be used if any tiles have their own unique configuration file. This is applicable to both the settings on the Tiles Tab and any custom zones (zoom levels) that have been built. In other words, if this option is not selected during a batch build, any custom zones created for a tile will be lost.
 
 # Setting up X-Plane
 
