@@ -36,13 +36,19 @@ Building tiles can be accomplished individually or as a batch. For first time us
 
 1. Specify the region for building a tile by opening the [Tiles collection and management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) and double-clicking the desired area to set that as the active tile indicated by a yellow box. The latitude and longitude in the top left corner of the [Tiles collection and management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) should match the latitude and longitude in the top left corner of the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window).
 
-2. Build the tile by clicking "All in one" in the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window) at which point you should see text in the output window as the tile is built.
+2. Modify settings as desired on the Tiles Configuration tab in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#ortho4xp-config-window) and click "Save Tile Config". Specify the imagery source and zoom level on the top of the Ortho4XP [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window).
+
+3. Build the tile by clicking "All in one" in the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window) at which point you should see text in the output window as the tile is built.
 
 # Building multiple tiles
 
 1. Specify the regions for building tiles in the [Tiles collection and management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) by holding Shift and clicking (left) the desired areas which will be indicated by a red box.
 
-2. On the left side of the same window under "Batch build tiles", select the top five options, "Assemble vector data", "Triangulate 3D mesh", "Draw water masks", "Build imagery/DSF" and "Extract overlays". Select "Batch Build" and text in the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window) output section should start appearing as the tiles are being built.
+2. Modify settings as desired on the Tiles Configuration tab in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#ortho4xp-config-window) and click "Save Tile Config". Specify the imagery source and zoom level on the top of the Ortho4XP [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window). These are the settings that will be used for all tiles.
+
+3. On the left side of the same window under "Batch build tiles", select the top five options, "Assemble vector data", "Triangulate 3D mesh", "Draw water masks", "Build imagery/DSF" and "Extract overlays". Select "Batch Build" and text in the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window) output section should start appearing as the tiles are being built.
+
+4. The "Read per tile cfg" option can be used if any tiles have their own unique configuration file. In other words, if a tile has specific settings that differ from what is currently set in the Tiles Config tab and is desired to be used, this option must be selected. All other tiles without a unique tile configuration will use the current settings in the Tile Config tab.
 
 # Setting up X-Plane
 
