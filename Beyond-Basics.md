@@ -2,7 +2,7 @@ There are a number of ways to use customize Ortho4XP but this section will provi
 
 # Global configuration file
 
-The global configuration file contains application settings and default settings used for building tiles. All of the settings can be viewed and modified in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#ortho4xp-config-window).
+The global configuration file contains application settings and "global" tile settings which the tiles configuration references. The term "global" can be a bit misleading since it's only used as an initial reference to create the tiles configuration files. When creating tiles, the settings in the tile configuration file, which is editable using the Tiles Configuration tab, are the settings used for creating tiles. All of the settings can be viewed and modified in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#ortho4xp-config-window).
 
 # Tile configuration files
 
@@ -12,9 +12,11 @@ Each tile has its own configuration file located within its own directory (e.g. 
 
 If modifications are made to a tile but the actual build process will be accomplished at a later time, make sure to save your work by selecting "Write Tile Cfg" in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#ortho4xp-config-window). This is automatically performed when you build tiles during the "Build Imagery/DSF" step.
 
-Additionally, the tile configuration file is not automatically loaded when you start Ortho4XP or select an active tile. After selecting a tile, the tile configuration must be loaded by selecting "Load Tile Cfg" in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#ortho4xp-config-window) and then click "Apply".
+Additionally, tile configurations are automatically loaded when you start Ortho4XP or change active tiles using the [Tiles collection and management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#tiles-collection-and-management-window). 
 
-Lastly, if tiles have been customized, it's important that the tile configuration file is loaded before the tile is rebuilt (specifically, clicking the "Build Imagery/DSF" button). If rebuilding multiple tiles using the Batch build tiles feature in the [Tiles collection and management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#tiles-collection-and-management-window), the "Read per tile cfg" option must be selected. Otherwise, the tile configuration file will be recreated using the global configuration defaults and all custom zoom levels will be lost.
+_Note: This behavior is different than the original version of Ortho4XP as it does not automatically load tile configurations._
+
+Lastly, if tiles have been customized, it's important that the tile configuration file is loaded before the tile is rebuilt (specifically, clicking the "Build Imagery/DSF" button). If rebuilding multiple tiles using the Batch build tiles feature in the [Tiles collection and management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#tiles-collection-and-management-window), the "Read per tile cfg" option must be selected. Otherwise, the tile configuration file will be recreated using the settings on the Tiles Configuration tab and all custom zoom levels will be lost.
 
 # Higher zoom level orthophotos near airports
 
