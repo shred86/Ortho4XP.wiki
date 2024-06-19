@@ -1,5 +1,6 @@
 # Main window
-![Main Screen](https://github.com/shred86/Ortho4XP/assets/32663154/b4dda651-9ae7-48af-a13d-b9e91188e001)
+
+![main_screen](https://github.com/shred86/Ortho4XP/assets/32663154/7e5e9f4e-5077-41ef-8303-1f3f297b16e0)
 
 The main window is what the user is presented when Ortho4XP is launched.
 
@@ -19,7 +20,11 @@ The main window is what the user is presented when Ortho4XP is launched.
 The three gray rectangles below the build options provide a progress bar for the build process. The blank white area is where text output is provided for the build process.
 
 # Ortho4XP Config window
-![Ortho4XP Config](https://github.com/shred86/Ortho4XP/assets/32663154/78919213-8176-4742-b85e-97fa0cd6ccef)
+
+
+![Tile Config Tab](https://github.com/shred86/Ortho4XP/assets/32663154/898f9d6f-94f3-4937-8403-8447a17d1035)
+
+![Global Config Tab](https://github.com/shred86/Ortho4XP/assets/32663154/14c817a9-ff9e-466d-aae4-49ab23de59c0)
 
 The Ortho4XP Config window is where you can set configuration options globally and for each individual tile. Clicking a setting name will provide information on that specific setting. That same information is provided below for reference.
 
@@ -74,14 +79,15 @@ The Ortho4XP Config window is where you can set configuration options globally a
 **Misc**
 * **custom_dem** - Path to an elevation data file to be used instead of the default Viewfinderpanoramas.org ones (J. de Ferranti). The raster must be in geopgraphical coordinates (EPSG:4326) but the extent need not match the tile boundary (requires Gdal). Regions of the tile that are not covered by the raster are mapped to zero altitude (can be useful for high resolution data over islands in particular).
 
+![Application Config Tab](https://github.com/shred86/Ortho4XP/assets/32663154/310769ad-7d88-4bfd-9733-8bb88589baaf)
+
 **Application**
 * **verbosity** - Verbosity determines the amount of information about the whole process which is printed on screen.  Critical errors, if any, are reported in all states as well as in the Log. Values above 1 are probably only useful for for debug purposes.
 * **cleaning_level** - Determines which temporary files are removed. Level 3 erases everything except the config and what is needed for X-Plane; Level 2 erases everything except what is needed to redo the current step only; Level 1 allows you to redo any prior step; Level 0 keeps every single file.
 * **overpass_server_choice** - The (country) of the Overpass OSM server used to grab vector data. It can be modified on the fly (as all _Application_ variables) in case of problem with a particular server.
 * **custom_scenery_dir** - Your X-Plane Custom Scenery. Used only for "1-click" creation (or deletion) of symbolic links from Ortho4XP tiles to there.
 * **custom_overlay_src** - The directory containing the sceneries with the overlays you would like to extract. You need to select the level of directory just _ABOVE_ Earth nav data.
-
-_Note: This forked version includes an additional custom_overlay_src_alternate option to specify a second source for overlays._
+* **custom_overlay_src_alternate** - If scenarios with overlays are not found in custom_overlay_src, set an alternate directory to search.
 
 * **skip_downloads** - Will only build the DSF and TER files but not the textures (neither download nor convert). This could be useful in cases where imagery cannot be shared.
 * **skip_converts** - Imagery will be downloaded but not converted from jpg to dds. Some user prefer to postprocess imagery with third party softwares prior to the dds conversion. In that case Step 3 needs to be run a second time after the retouch work.
@@ -101,7 +107,7 @@ _Note: This forked version includes an additional custom_overlay_src_alternate o
 * **Exit** - Close the Ortho4XP config window.
 
 # Tiles collection and management window
-![Tiles collection and management](https://github.com/shred86/Ortho4XP/assets/32663154/2c83cd8f-13ff-4d72-99f3-958551662c0b)
+![Tiles collection and management window](https://github.com/shred86/Ortho4XP/assets/32663154/78046548-8277-47fb-8da8-59e3f624b3ee)
 This window allows users to select/change the current active tile, erase cached data and build multiple times at once (batch build). It is also used to create symlinks to the X-Plane Global Scenery directory. More information on symlinks can be found in the [Basic Setup: Storage section](https://github.com/shred86/Ortho4XP/wiki/Basic-Setup#storage).
 
 **Active tile**
