@@ -22,7 +22,7 @@ X-Plane will search for scenery data in the Custom Scenery directory, so if the 
 
 Ortho4XP has a built-in feature that allows users to quickly create symlinks from the user interface. To use this feature, the location of X-Plane's Custom Scenery directory has to be specified in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#ortho4xp-config-window) "custom_scenery_dir" field (e.g. `/Users/pilot/X-Plane 12/Custom Scenery`).
 
-Once you have created tiles, they will appear in the [Tiles collection and management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) as black rectangles with the orthophoto provider and ZL used (BI 16 in the example screenshot below). By holding Control on the keyboard and mouse clicking (left) a tile, a symlink is created in the X-Plane Custom Scenery directory which is indicated by the text within the tile rectangle turning bold. To remove the link (use default X-Plane scenery for that tile), simply Control click the same tile.
+Once you have created tiles, they will appear in the [Tiles Collection and Management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) as black rectangles with the orthophoto provider and ZL used (BI 16 in the example screenshot below). By holding Control on the keyboard and mouse clicking (left) a tile, a symlink is created in the X-Plane Custom Scenery directory which is indicated by the text within the tile rectangle turning bold. To remove the link (use default X-Plane scenery for that tile), simply Control click the same tile.
 
 ![Symlink Tiles](https://github.com/shred86/Ortho4XP/assets/32663154/55a95e5d-e596-42ac-b682-ad6cd402adf2)
 
@@ -34,21 +34,23 @@ Building tiles can be accomplished individually or as a batch. For first time us
 
 # Building a single tile
 
-1. Specify the region for building a tile by opening the [Tiles collection and management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) and double-clicking the desired area to set that as the active tile indicated by a yellow box. The latitude and longitude in the top left corner of the [Tiles collection and management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) should match the latitude and longitude in the top left corner of the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window).
+1. Specify the region for building a tile by opening the [Tiles Collection and Management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) and double-clicking the desired area to set that as the active tile indicated by a yellow box. The latitude and longitude in the top left corner of the [Tiles Collection and Management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) should match the latitude and longitude in the top left corner of the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window).
 
-2. Modify settings as desired on the Tiles Configuration tab in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#ortho4xp-config-window) and click "Save Tile Config". Specify the imagery source and zoom level on the top of the Ortho4XP [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window).
+2. Specify the imagery source and zoom level on the top of the Ortho4XP [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window).
 
-3. Build the tile by clicking "All in one" in the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window) at which point you should see text in the output window as the tile is built.
+3. Specific tile settings can be modified on the Tiles Configuration tab in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#ortho4xp-config-window). Tiles that have not yet been built will not have a tile configuration file and the settings on the Tile Configuration tab will be read-only since the global tile settings are being used. If changes to the setting are desired for an individual tile, click "Save Tile Cfg" which will allow settings to be adjusted as a tile configuration file now exists.
+
+4. Build the tile by clicking "All in one" in the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window) at which point you should see text in the output window as the tile is built.
 
 # Building multiple tiles
 
-1. Specify the regions for building tiles in the [Tiles collection and management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) by holding Shift and clicking (left) the desired areas which will be indicated by a red box.
+1. Specify the regions for building tiles in the [Tiles Collection and Management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) by holding Shift and clicking (left) the desired areas which will be indicated by a red box.
 
-2. Modify settings as desired on the Tiles Configuration tab in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#ortho4xp-config-window) and click "Save Tile Config". Specify the imagery source and zoom level on the top of the Ortho4XP [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window). These are the settings that will be used for all tiles.
+2. Specify the imagery source and zoom level on the top of the Ortho4XP [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window). These are the settings that will be used for all tiles.
 
 3. On the left side of the same window under "Batch build tiles", select the top five options, "Assemble vector data", "Triangulate 3D mesh", "Draw water masks", "Build imagery/DSF" and "Extract overlays". Select "Batch Build" and text in the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window) output section should start appearing as the tiles are being built.
 
-4. The "Read per tile cfg" option can be used if any tiles have their own unique configuration file. This is applicable to both the settings on the Tiles Tab and any custom zones (zoom levels) that have been built. In other words, if this option is not selected during a batch build, any custom zones created for a tile will be lost.
+4. The "Override tile cfg" option can be used if a user wants to force using global tile settings which will overwrite any existing tile configurations, including their zones.
 
 # Setting up X-Plane
 
