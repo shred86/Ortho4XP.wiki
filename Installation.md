@@ -7,7 +7,14 @@ If updating from a previous version, only the executable file is needed which ca
 
 ## Download Links
 
-### Version 14.1.02 (latest)
+### Version 14.1.03 (latest)
+| Operating System  | Architecture | Full Version | Update   |
+| ----------------- | ------------ | ------------ | -------- |
+| Windows 11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1r1OnUuDuxXEx73z4ZVF3ORVAQdUGj-Bf/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1c4vW0MgjHEE2UAlZ5Kq9Qi3vX4X5ZtCi/view?usp=share_link) |
+| macOS 14.5        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1lDqtntItHFR_kXM-NNtHm0Nlocm2csHj/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1alBZE4_s2RVT7Nerht-UYELK-zHpJwtF/view?usp=share_link) |
+| Linux             | x86 64-bit   | [Download](https://drive.google.com/file/d/1XgFzhJfWrDH-6CvwFHx8VLNAy-aDFXSc/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1329jveQxe0Ki9RKA4_V1q43CrKLmhWBW/view?usp=share_link) |
+
+### Version 14.1.02
 | Operating System  | Architecture | Full Version | Update   |
 | ----------------- | ------------ | ------------ | -------- |
 | Windows 11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1GhFxDMmYudzbbiXeczVYFFvWfypMNE4K/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1ZnAB8-uLwQDAO7Z_JK-cSGm6_G4ql4pC/view?usp=share_link) |
@@ -21,7 +28,7 @@ If updating from a previous version, only the executable file is needed which ca
 | macOS 14.5        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1i3uTrIghylL69SJlFzWx84aaYadvoFfP/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1xerBUpSolJ361q_DEz9Fk23Bp9FMXDlK/view?usp=share_link) |
 | Linux             | x86 64-bit   | [Download](https://drive.google.com/file/d/1WCTOaGo7ok0GgI2G7manj_yxzO9GTOF5/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1NhB8EZ9XKBthcr44ArduAn08Yo8SO5Wi/view?usp=share_link) |
 
-Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time Ortho4XP is opened, it can take up to 10-20 seconds before you see the main interface appear.
+Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time Ortho4XP is opened, it can take up to 10-20 seconds before the main interface appears.
 
 ## Additional steps for macOS
 Before launching Ortho4XP, macOS users will have to remove macOS security restrictions on application and its dependencies.
