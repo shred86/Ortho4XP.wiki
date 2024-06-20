@@ -110,8 +110,9 @@ The settings on the Global Config tab are identical to the Tile Config tab.
 * **Exit** - Close the Ortho4XP config window.
 
 # Tiles collection and management window
-![Tiles collection and management window](https://github.com/shred86/Ortho4XP/assets/32663154/78046548-8277-47fb-8da8-59e3f624b3ee)
-This window allows users to select/change the current active tile, erase cached data and build multiple times at once (batch build). It is also used to create symlinks to the X-Plane Global Scenery directory. More information on symlinks can be found in the [Basic Setup: Storage section](https://github.com/shred86/Ortho4XP/wiki/Basic-Setup#storage).
+![Tiles and Collection Management](https://github.com/shred86/Ortho4XP/assets/32663154/01fff4aa-e590-4587-a58e-42629e46bad7)
+
+This window allows users to select/change the current active tile, erase cached data and build multiple times at once (batch build). It is also used to create symlinks to the X-Plane Global Scenery directory. More information on symlinks can be found in the [Basic Setup: Storage section](https://github.com/shred86/Ortho4XP/wiki/Basic-Setup#storage). If a tile has been built, it will display as a black rectangle with the imagery provider identifier and zoom level (e.g., "BI 16" in the example screenshot above). If a built tile has custom zones (zoom levels), an asterisk will display next to the zoom level number (e.g., "BI 16*").
 
 **Active tile**
 * Displays the coordinates of the currently selected/active tile.
