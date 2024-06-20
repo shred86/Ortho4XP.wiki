@@ -109,7 +109,7 @@ The settings on the Global Config tab are identical to the Tile Config tab.
 * **Apply** - Apply any changed settings to include any loaded configuration files.
 * **Exit** - Close the Ortho4XP config window.
 
-# Tiles collection and management window
+# Tiles Collection and Management window
 ![Tiles and Collection Management](https://github.com/shred86/Ortho4XP/assets/32663154/01fff4aa-e590-4587-a58e-42629e46bad7)
 
 This window allows users to select/change the current active tile, erase cached data and build multiple times at once (batch build). It is also used to create symlinks to the X-Plane Global Scenery directory. More information on symlinks can be found in the [Basic Setup: Storage section](https://github.com/shred86/Ortho4XP/wiki/Basic-Setup#storage). If a tile has been built, it will display as a black rectangle with the imagery provider identifier and zoom level (e.g., "BI 16" in the example screenshot above). If a built tile has custom zones (zoom levels), an asterisk will display next to the zoom level number (e.g., "BI 16*").
@@ -135,7 +135,7 @@ This window allows users to select/change the current active tile, erase cached 
 * **Refresh** - Refresh the window.
 * **Exit** - Close the Tiles collection and management window.
 
-# Preview custom zoomlevels window
+# Preview / Custom Zoom Levels window
 ![Preview custom zoomlevels](https://github.com/shred86/Ortho4XP/assets/32663154/ba896024-3795-4ade-a478-6c462d7e8195)
 This window is used to specify customized source and/or zoom levels for a tile.
 
