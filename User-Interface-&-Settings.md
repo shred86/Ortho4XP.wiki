@@ -21,12 +21,10 @@ The three gray rectangles below the build options provide a progress bar for the
 
 # Ortho4XP Config window
 
-
+## Tile Config
 ![Tile Config Tab](https://github.com/shred86/Ortho4XP/assets/32663154/898f9d6f-94f3-4937-8403-8447a17d1035)
 
-![Global Config Tab](https://github.com/shred86/Ortho4XP/assets/32663154/14c817a9-ff9e-466d-aae4-49ab23de59c0)
-
-The Ortho4XP Config window is where you can set configuration options globally and for each individual tile. Clicking a setting name will provide information on that specific setting. That same information is provided below for reference.
+The Ortho4XP Config window is where configuration options can be modified for individual tile, global tile and application settings. The Tile Config tab displays the active tile configuration settings, if a configuration file exists. If a tile configuration file does not exist, the fields will be read only. To modify the settings, click "Save Tile Cfg" first at which point the fields become editable since a tile configuration file now exists. Clicking a setting name will provide information on that specific setting. That same information is provided below for reference.
 
 **Vector data**
 * **apt_smoothing_pix** - How much gaussian blur is applied to the elevation raster for the look up of altitude over airports. Unit is the evelation raster pixel size.
@@ -79,9 +77,14 @@ The Ortho4XP Config window is where you can set configuration options globally a
 **Misc**
 * **custom_dem** - Path to an elevation data file to be used instead of the default Viewfinderpanoramas.org ones (J. de Ferranti). The raster must be in geopgraphical coordinates (EPSG:4326) but the extent need not match the tile boundary (requires Gdal). Regions of the tile that are not covered by the raster are mapped to zero altitude (can be useful for high resolution data over islands in particular).
 
+## Global Config
+![Global Config Tab](https://github.com/shred86/Ortho4XP/assets/32663154/14c817a9-ff9e-466d-aae4-49ab23de59c0)
+
+The settings on the Global Config tab are identical to the Tile Config tab.
+
+## Application Config
 ![Application Config Tab](https://github.com/shred86/Ortho4XP/assets/32663154/310769ad-7d88-4bfd-9733-8bb88589baaf)
 
-**Application**
 * **verbosity** - Verbosity determines the amount of information about the whole process which is printed on screen.  Critical errors, if any, are reported in all states as well as in the Log. Values above 1 are probably only useful for for debug purposes.
 * **cleaning_level** - Determines which temporary files are removed. Level 3 erases everything except the config and what is needed for X-Plane; Level 2 erases everything except what is needed to redo the current step only; Level 1 allows you to redo any prior step; Level 0 keeps every single file.
 * **overpass_server_choice** - The (country) of the Overpass OSM server used to grab vector data. It can be modified on the fly (as all _Application_ variables) in case of problem with a particular server.
@@ -126,7 +129,7 @@ This window allows users to select/change the current active tile, erase cached 
 * **Draw water masks** - Specifies to draw water masks during a batch build.
 * **Build imagery/DSF** - Specifies to build imagery/DSF during a batch build.
 * **Extract overlays** - Specifies to extract overlays during a batch build.
-* **Read per tile cfg** - Specifies to use the specific tile configuration file during a batch build. This should be used if any Ortho4XP Config settings or custom zoom levels were defined for tiles.
+* **Override tile cfg** - Use global tile settings on all tiles which will overwrite any existing tile configurations, to include zones.
 * **Batch Build** - Start the batch build.
 * **Refresh** - Refresh the window.
 * **Exit** - Close the Tiles collection and management window.
