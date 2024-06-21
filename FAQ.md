@@ -17,9 +17,3 @@ There is likely an incorrectly tagged feature in OSM as a coastline in an area w
 ## Why do some of my orthophotos have white squares?
 
 This is due to a server issue of the orthophoto provider. Delete the cached orthophotos by opening the Tile collection and management window, select the tile having issues (double click to make it the active tile), select the "Jpeg imagery" option under "Erase cached data" and click "Delete". Alternatively, browse to the `Ortho4XP/Orthophotos` directory (this is located in the `_internal` folder for users running the packaged version of Ortho4XP) and delete the tile folder. Rebuild the tile and the orthophoto will be redownloaded.
-
-## Why are my custom tile changes missing (e.g. custom ZLs)?
-
-As explained in the [Beyond basics: Tile configuration file section](https://github.com/shred86/Ortho4XP/wiki/Beyond-Basics#tile-configuration-files), the tile configuration file does not automatically load. Try loading the tile configuration file by using the "Load Tile Cfg" button in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#ortho4xp-config-window) and selecting "Apply".
-
-Another reason might be that the configuration file was accidentally overridden. This can happen if the tile was rebuilt before the tile configuration was loaded (single tile) or the "Read per tile cfg" option was not selected (batch build).
