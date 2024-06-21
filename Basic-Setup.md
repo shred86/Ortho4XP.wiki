@@ -22,7 +22,7 @@ X-Plane will search for scenery data in the Custom Scenery directory, so if the 
 
 Ortho4XP has a built-in feature that allows users to quickly create symlinks from the user interface. To use this feature, the location of X-Plane's Custom Scenery directory has to be specified in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#ortho4xp-config-window) "custom_scenery_dir" field (e.g. `/Users/pilot/X-Plane 12/Custom Scenery`).
 
-Once you have created tiles, they will appear in the [Tiles Collection and Management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) as black rectangles with the orthophoto provider and ZL used (BI 16 in the example screenshot below). By holding Control on the keyboard and mouse clicking (left) a tile, a symlink is created in the X-Plane Custom Scenery directory which is indicated by the text within the tile rectangle turning bold. To remove the link (use default X-Plane scenery for that tile), simply Control click the same tile.
+Once tiles have been created, they will appear in the [Tiles Collection and Management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) as black rectangles with the orthophoto provider and ZL used (BI 16 in the example screenshot below). By holding Control on the keyboard and mouse clicking (left) a tile, a symlink is created in the X-Plane Custom Scenery directory which is indicated by the text within the tile rectangle turning bold. To remove the link (use default X-Plane scenery for that tile), simply Control click the same tile.
 
 ![Symlink Tiles](https://github.com/shred86/Ortho4XP/assets/32663154/55a95e5d-e596-42ac-b682-ad6cd402adf2)
 
