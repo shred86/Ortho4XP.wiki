@@ -7,7 +7,14 @@ If updating from a previous version, only the executable file is needed which ca
 
 ## Download Links
 
-### Version 14.1.03 (latest)
+### Version 14.1.04 (latest)
+| Operating System  | Architecture | Full Version | Update   |
+| ----------------- | ------------ | ------------ | -------- |
+| Windows 11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1zAZW5i0JX6B9pjjotsQmzkyTka3pO48r/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1NcynB5hoaQPlC6bVgPh5IgKxcbOoK54J/view?usp=share_link) |
+| macOS 14.5        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1gr3DQRJy65m9z9f4KXCCCPM8eCQ1a1Ii/view?usp=share_link)     | [Download](https://drive.google.com/file/d/13B9uuOq21s7bJB5GeF4Li8qNAXCkRS6Q/view?usp=share_link) |
+| Linux             | x86 64-bit   | [Download](https://drive.google.com/file/d/1qQxT57Z9FgGTt5JCIRzKn3VYHjw2Y7fo/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1-BIXS6RcDZxfnayXHnVqDAHTTRoKsCSo/view?usp=share_link) |
+
+### Version 14.1.03
 | Operating System  | Architecture | Full Version | Update   |
 | ----------------- | ------------ | ------------ | -------- |
 | Windows 11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1r1OnUuDuxXEx73z4ZVF3ORVAQdUGj-Bf/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1c4vW0MgjHEE2UAlZ5Kq9Qi3vX4X5ZtCi/view?usp=share_link) |
