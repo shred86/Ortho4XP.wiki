@@ -52,6 +52,8 @@ Building tiles can be accomplished individually or as a batch. For first time us
 
 4. The "Override tile cfg" option can be used if a user wants to force using global tile settings which will overwrite any existing tile configurations, including their zones.
 
+_Note: This behavior is different from the original version of Ortho4XP which overrides tile configurations by default._
+
 # Setting up X-Plane
 
 There's a couple steps that need to be accomplished to make everything work correctly with X-Plane.
