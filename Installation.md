@@ -1,7 +1,7 @@
 Ortho4XP is a Python-based tool that relies on various dependencies. Two methods exist for setting up Ortho4XP, the [recommended setup](https://github.com/shred86/Ortho4XP/wiki/Installation#recommended-setup) which is a bundled version requiring no additional setup and the [manual setup](https://github.com/shred86/Ortho4XP/wiki/Installation#manual-setup) where dependencies must be installed separately.
 
 # Recommended setup
-Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP. The data for Ortho4XP is located in `/_internal/Ortho4XP_Data/`.
+Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP. The application and `_internal` folder must be kept together. The data for Ortho4XP is located in `/_internal/Ortho4XP_Data/`.
 
 If updating from a previous version, only the executable file is needed which can be downloaded using the link in the Update column. macOS users will have to reapply the additional steps mentioned below.
 
