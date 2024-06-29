@@ -1,4 +1,4 @@
-Ortho4XP is a tool developed in the Python programming language which utilizes several different dependencies. Using [PyInstaller](https://pyinstaller.org/en/stable/), everything has been bundled into a package allowing users to simply download and run the application without any additional setup.
+Ortho4XP is a tool developed in the Python programming language which utilizes several different dependencies. Using [PyInstaller](https://pyinstaller.org/en/stable/), everything has been bundled into a package allowing users to simply download and run the application without any additional setup. 
 
 # Recommended setup
 Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP. The data for Ortho4XP is located in `/_internal/Ortho4XP_Data/`.
@@ -46,7 +46,7 @@ Before launching Ortho4XP, macOS users will have to remove macOS security restri
 
 # Manual setup
 
-[Download](https://github.com/shred86/Ortho4XP/archive/refs/heads/master.zip) this repository and extract it to a preferred location on your computer and follow the instructions for your operation system below.
+For users who prefer not to use the bundled/packaged version, Ortho4XP can be set up manually by first [clicking here to download](https://github.com/shred86/Ortho4XP/archive/refs/heads/master.zip) this repository, extract it to a preferred location on your computer and follow the instructions for your operation system below.
 
 ## Windows
 
