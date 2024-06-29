@@ -24,7 +24,7 @@ Ortho4XP has a built-in feature that allows users to quickly create symlinks fro
 
 Once tiles have been created, they will appear in the [Tiles Collection and Management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) as black rectangles with the orthophoto provider and ZL used (BI 16 in the example screenshot below). By holding Control on the keyboard and mouse clicking (left) a tile, a symlink is created in the X-Plane Custom Scenery directory which is indicated by the text within the tile rectangle turning bold. To remove the link (use default X-Plane scenery for that tile), simply Control click the same tile.
 
-![Symlink Tiles](https://github.com/shred86/Ortho4XP/assets/32663154/55a95e5d-e596-42ac-b682-ad6cd402adf2)
+![sym_link](https://github.com/shred86/Ortho4XP/assets/32663154/d9e7ec15-f986-4bba-895f-e1223c2b23dd)
 
 # Overlays
 
