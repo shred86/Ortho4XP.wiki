@@ -7,33 +7,12 @@ If updating from a previous version, only the executable file is needed which ca
 
 ## Download Links
 
-### Version 14.1.04 (latest)
+### Version 14.1.04
 | Operating System  | Architecture | Full Version | Update   |
 | ----------------- | ------------ | ------------ | -------- |
-| Windows 11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1zAZW5i0JX6B9pjjotsQmzkyTka3pO48r/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1NcynB5hoaQPlC6bVgPh5IgKxcbOoK54J/view?usp=share_link) |
+| Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1zAZW5i0JX6B9pjjotsQmzkyTka3pO48r/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1NcynB5hoaQPlC6bVgPh5IgKxcbOoK54J/view?usp=share_link) |
 | macOS 14.5        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1gr3DQRJy65m9z9f4KXCCCPM8eCQ1a1Ii/view?usp=share_link)     | [Download](https://drive.google.com/file/d/13B9uuOq21s7bJB5GeF4Li8qNAXCkRS6Q/view?usp=share_link) |
 | Linux             | x86 64-bit   | [Download](https://drive.google.com/file/d/1qQxT57Z9FgGTt5JCIRzKn3VYHjw2Y7fo/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1-BIXS6RcDZxfnayXHnVqDAHTTRoKsCSo/view?usp=share_link) |
-
-### Version 14.1.03
-| Operating System  | Architecture | Full Version | Update   |
-| ----------------- | ------------ | ------------ | -------- |
-| Windows 11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1r1OnUuDuxXEx73z4ZVF3ORVAQdUGj-Bf/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1c4vW0MgjHEE2UAlZ5Kq9Qi3vX4X5ZtCi/view?usp=share_link) |
-| macOS 14.5        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1lDqtntItHFR_kXM-NNtHm0Nlocm2csHj/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1alBZE4_s2RVT7Nerht-UYELK-zHpJwtF/view?usp=share_link) |
-| Linux             | x86 64-bit   | [Download](https://drive.google.com/file/d/1XgFzhJfWrDH-6CvwFHx8VLNAy-aDFXSc/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1329jveQxe0Ki9RKA4_V1q43CrKLmhWBW/view?usp=share_link) |
-
-### Version 14.1.02
-| Operating System  | Architecture | Full Version | Update   |
-| ----------------- | ------------ | ------------ | -------- |
-| Windows 11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1GhFxDMmYudzbbiXeczVYFFvWfypMNE4K/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1ZnAB8-uLwQDAO7Z_JK-cSGm6_G4ql4pC/view?usp=share_link) |
-| macOS 14.5        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1L6eziCTYrjHDnNLhuUAtMwHG4LZyHvXt/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1sA2n2r0B_qY6lJbpsEedbq0MBbD217cR/view?usp=share_link) |
-| Linux             | x86 64-bit   | [Download](https://drive.google.com/file/d/1zSYz98Udb41TzCISSvO8wPS1zEt_314y/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1ohCa9UyNGZ8BaJ9Nt7faj3b3Yj-IET2r/view?usp=share_link) |
-
-### Version 14.1.01
-| Operating System  | Architecture | Full Version | Update   |
-| ----------------- | ------------ | ------------ | -------- |
-| Windows 11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1ac23xar_YCkKVNoF2lgDp4YTABguhAsr/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1PRQVpd3CyC4Ah5Uc0PA140RkOQ-dfd4a/view?usp=share_link) |
-| macOS 14.5        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1i3uTrIghylL69SJlFzWx84aaYadvoFfP/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1xerBUpSolJ361q_DEz9Fk23Bp9FMXDlK/view?usp=share_link) |
-| Linux             | x86 64-bit   | [Download](https://drive.google.com/file/d/1WCTOaGo7ok0GgI2G7manj_yxzO9GTOF5/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1NhB8EZ9XKBthcr44ArduAn08Yo8SO5Wi/view?usp=share_link) |
 
 Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time Ortho4XP is opened, it can take up to 10-20 seconds before the main interface appears.
 
