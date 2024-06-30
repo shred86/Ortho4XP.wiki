@@ -30,6 +30,8 @@ Once tiles have been created, they will appear in the [Tiles Collection and Mana
 
 Overlays are a type of tile that superimposes content over another tile, such as adding buildings or other structures. Ortho4XP will need to extract the existing overlays as a part of the tile building process, so the "custom_overlay_src" in the [Ortho4XP Config window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#ortho4xp-config-window) must be specified. In most installations, this is set to the "X-Plane 12 Global Scenery" directory located in "X-Plane 12/Global Scenery" (e.g., `/Users/pilot/X-Plane 12/Global Scenery/X-Plane 12 Global Scenery`).
 
+When Ortho4XP creates tiles, the extracted overlays are built in a folder titled "yOrtho4XP_Overlays" which is located in the base Ortho4XP directory (located in `_internal/Ortho4XP_Data/` for users running the pre-packaged version of Ortho4XP). This folder will have to be moved or copied to X-Plane's Custom Scenery directory (e.g. `/Users/pilot/X-Plane 12/Custom Scenery`) or alternatively, a symlink can be created from the [Tiles Collection and Management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) by pressing the letter "O" on the keyboard. If a symlink already exists, it will be deleted.
+
 Building tiles can be accomplished individually or as a batch. For first time users, consider creating an individual tile first to make sure everything is functioning as expected before creating a large batch of tiles.
 
 # Building a single tile
@@ -56,14 +58,14 @@ _Note: This behavior is different from the original version of Ortho4XP which ov
 
 # Setting up X-Plane
 
-There's a couple steps that need to be accomplished to make everything work correctly with X-Plane.
+When X-Plane is launched, the "Custom Scenery" directory is searched and if new scenery files are detected, they are added to the `scenery.ini` file located in that same directory. This file determines the order in which scenery is loaded/prioritized and will need to be adjusted for everything to load correctly. 
 
-1. When Ortho4XP creates tiles, the extracted overlays are built in a folder titled "yOrtho4XP_Overlays" which is located in the base Ortho4XP directory (located in `_internal/Ortho4XP_Data/` for users running the pre-packaged version of Ortho4XP). Move or copy the "yOrtho4XP_Overlays" folder to X-Plane's Custom Scenery directory (e.g. `/Users/pilot/X-Plane 12/Custom Scenery`).
+1. Launch X-Plane and after getting to the main menu, quit X-Plane.
 
-2. When X-Plane is launched, the "Custom Scenery" directory is searched and if new scenery files are detected, they are added to the `scenery.ini` file located in that same directory. This file determines the order in which scenery is loaded/prioritized and will need to be adjusted for everything to load correctly. Launch X-Plane and after getting to the main menu, quit X-Plane and open the `scenery.ini` file located in X-Plane Custom Scenery directory. Several entries will be present but the ones that need to be moved are those the Ortho4XP produced overlay and tiles folders. Move the `SCENERY_PACK Custom Scenery/yOrtho4XP_Overlays/` and `SCENERY_PACK Custom Scenery/zOrtho4XP_+33-112/` to the bottom. For an X-Plane install with only the default U.S. scenery and no other scenery add-ons, the file should look like the picture below:
+2. Open the `scenery.ini` file located in X-Plane Custom Scenery directory. Several entries will be present but the ones that need to be moved are the Ortho4XP produced overlay and tile folders. Move the `SCENERY_PACK Custom Scenery/yOrtho4XP_Overlays/` and `SCENERY_PACK Custom Scenery/zOrtho4XP_+33-112/` to the bottom. For an X-Plane install with only the default U.S. scenery and no other scenery add-ons, the file should look like the picture below:
 
 ![scenery file](https://github.com/shred86/Ortho4XP/assets/32663154/a6578dfe-27d8-4082-8a0a-ef762982156c)
 
 If multiple tiles were built, then multiple lines for each tile will be present (zOrtho4XP_+xx-xxx).
 
-For more information on organizing the scenery.ini file, refer to the explanation on the [simHeaven FAQ](https://simheaven.com/).
+For more information on organizing the `scenery.ini` file, refer to the explanation on the [simHeaven FAQ](https://simheaven.com/).
