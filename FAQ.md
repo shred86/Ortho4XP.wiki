@@ -6,6 +6,10 @@ Yes. Ortho4XP provides an updated bash mesh (the 3-dimension surface) and textur
 
 # Issues
 
+## Why does there appear to be a gap or shadow between the land and water?
+
+This happens if `custom_overlay_src` is not set to the `X-Plane 12 Global Scenery` directory or if it set, the tile with the issue is likely in an area where the Earth nav data is in the `X-Plane 12 Demo Areas` directory. In the latter case, the `custom_overlay_src_alternate` can be set to the `X-Plane 12 Demo Areas` such that if the Earth nav data is not found in the `custom_overlay_src` directory, the `custom_overlay_src_alternate` directory is searched.
+
 ## Why are there some "bumpy" runways?
 
 This is likely caused by an issue with the OSM data resulting in the airfield not being appropriately flattened. To fix this, encode its boundary as a closed way on OSM (don’t forget to add the tag ”aeroway”=”aerodrome”, then (optional but recommended) one tag for its name and one for its ICAO code). Pay attention to reuse as much as possible existing OSM nodes, and to close the way.
