@@ -21,7 +21,9 @@ Before launching Ortho4XP, macOS users will have to remove macOS security restri
 1. Open a Terminal window and browse to your Ortho4XP folder:
 `cd /path/to/Ortho4XP`
 
-1. Run the following which can several minutes to complete: `xattr -dr com.apple.quarantine *`
+2. Run the following which can several minutes to complete: `xattr -dr com.apple.quarantine *`
+
+Additionally, Rosetta is required for one of the tools used by Ortho4XP which can be installed by running the following from terminal: `softwareupdate --install-rosetta`
 
 # Manual setup
 
