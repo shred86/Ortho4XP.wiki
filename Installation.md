@@ -7,7 +7,7 @@ If updating from a previous version, only the executable file is needed which ca
 
 ## Download Links
 
-### Version 14.1.05
+### Version 14.1.07
 | Operating System  | Architecture | Full Version | Update   |
 | ----------------- | ------------ | ------------ | -------- |
 | Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1zAZW5i0JX6B9pjjotsQmzkyTka3pO48r/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1NcynB5hoaQPlC6bVgPh5IgKxcbOoK54J/view?usp=share_link) |
