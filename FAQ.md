@@ -6,6 +6,10 @@ Yes. Ortho4XP provides an updated bash mesh (the 3-dimension surface) and textur
 
 # Issues
 
+## When I try to launch Ortho4XP, I get a popup message with the error ""Python.framework" is damaged and can't be opened. You should move it to the Trash."
+
+This is likely due to a permissions issue with macOS. Make sure you performed the [additional steps for macOS](https://github.com/shred86/Ortho4XP/wiki/Installation#additional-steps-for-macos) on the installation page.
+
 ## Why does there appear to be a gap or shadow between the land and water?
 
 This happens if `custom_overlay_src` is not set to the `X-Plane 12 Global Scenery` directory or if it set, the tile with the issue is likely in an area where the Earth nav data is in the `X-Plane 12 Demo Areas` directory. In the latter case, the `custom_overlay_src_alternate` can be set to the `X-Plane 12 Demo Areas` such that if the Earth nav data is not found in the `custom_overlay_src` directory, the `custom_overlay_src_alternate` directory is searched.
