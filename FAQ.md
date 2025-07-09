@@ -14,6 +14,10 @@ This is likely due to a permissions issue with macOS. Make sure you performed th
 
 Make sure the `custom_overlay_source` is set to your `X-Plane 12 Global Scenery` directory (e.g., `../X-Plane 12/Global Scenery/X-Plane 12 Global Scenery`).
 
+## When building a tile, an error in the console asserts, "ERROR: Triangle4XP really couldn't make it !"
+
+Try adjusting the `min_angle` for the tile configuration to a value in the 0-5 range.
+
 ## Why does there appear to be a gap or shadow between the land and water?
 
 This happens if `custom_overlay_src` is not set to the `X-Plane 12 Global Scenery` directory or if it set, the tile with the issue is likely in an area where the Earth nav data is in the `X-Plane 12 Demo Areas` directory. In the latter case, the `custom_overlay_src_alternate` can be set to the `X-Plane 12 Demo Areas` such that if the Earth nav data is not found in the `custom_overlay_src` directory, the `custom_overlay_src_alternate` directory is searched.
