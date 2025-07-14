@@ -17,7 +17,7 @@ With version 1.40.08, the full version must be downloaded. Move everything in th
 | ----------------- | ------------ | ------------ | -------- |
 | Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1iAQf--6KTLhyQOfZbWbWwI3w71RhTHuL/view?usp=sharing)     | N/A |
 | macOS 15.5        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1-x8w0-6l3MBiWAh5m88vZpXNz4d4zT0-/view?usp=sharing)     | N/A |
-| Linux             | x86 64-bit   | [Download](https://drive.google.com/file/d/10S3gelWpTjWK3Bu8AmYGulQPIv9pIwLa/view?usp=share_link)     | N/A |
+| Linux (Debian 12.11)             | x86 64-bit   | [Download](https://drive.google.com/file/d/10S3gelWpTjWK3Bu8AmYGulQPIv9pIwLa/view?usp=share_link)     | N/A |
 
 Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time Ortho4XP is opened, it can take up to 10-20 seconds before the main interface appears.
 
