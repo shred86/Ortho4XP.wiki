@@ -5,7 +5,7 @@ Ortho4XP is a Python-based tool that relies on various dependencies. Two methods
 Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP. The application and `_internal` folder must be kept together. The data for Ortho4XP is located in `/_internal/Ortho4XP_Data/`.
 
 ## Updating from previous version
-With version 1.40.08, the full version must be downloaded. Move everything in the "Ortho4XP_Data" folder except "Utils" and "Providers" (unless you have modified or custom providers) from your previous version of Ortho4XP to the new version of Ortho4XP.
+With version 1.40.08, the full version must be downloaded. Move everything in the "Ortho4XP_Data" folder except "Utils" and "Providers" (unless you have modified or custom providers) **from your previous version of Ortho4XP** to the new version of Ortho4XP.
 
 ![copy_example gif 57e118eab51f526109bf44e83be2e929](https://github.com/user-attachments/assets/2f920130-61c8-4e47-a6dc-690063cc731a)
 
