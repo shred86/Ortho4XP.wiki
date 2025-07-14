@@ -1,17 +1,26 @@
 Ortho4XP is a Python-based tool that relies on various dependencies. Two methods exist for setting up Ortho4XP, the [recommended setup](https://github.com/shred86/Ortho4XP/wiki/Installation#recommended-setup) which is a bundled version requiring no additional setup and the [manual setup](https://github.com/shred86/Ortho4XP/wiki/Installation#manual-setup) where dependencies must be installed separately.
 
 # Recommended setup
+## New installation
 Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP. The application and `_internal` folder must be kept together. The data for Ortho4XP is located in `/_internal/Ortho4XP_Data/`.
 
-If updating from a previous version, only the executable file is needed which can be downloaded using the link in the Update column. macOS users will have to reapply the additional steps mentioned below.
+## Updating from previous version
+With version 1.40.08, the full version must be downloaded. Move everything in the "Ortho4XP_Data" folder except "Utils" and "Providers" (unless you have modified or custom providers) from your previous version of Ortho4XP to the new version of Ortho4XP.
+
+![copy_example gif 57e118eab51f526109bf44e83be2e929](https://github.com/user-attachments/assets/2f920130-61c8-4e47-a6dc-690063cc731a)
+
 
 ## Download Links
+
+### Version 14.1.08
+| Operating System  | Architecture | Full Version | Update   |
+| ----------------- | ------------ | ------------ | -------- |
+| Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1iAQf--6KTLhyQOfZbWbWwI3w71RhTHuL/view?usp=sharing)     | N/A |
+| macOS 15.5        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1-x8w0-6l3MBiWAh5m88vZpXNz4d4zT0-/view?usp=sharing)     | N/A |
 
 ### Version 14.1.07
 | Operating System  | Architecture | Full Version | Update   |
 | ----------------- | ------------ | ------------ | -------- |
-| Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1zAZW5i0JX6B9pjjotsQmzkyTka3pO48r/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1NcynB5hoaQPlC6bVgPh5IgKxcbOoK54J/view?usp=share_link) |
-| macOS 14.5        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1gr3DQRJy65m9z9f4KXCCCPM8eCQ1a1Ii/view?usp=share_link)     | [Download](https://drive.google.com/file/d/13B9uuOq21s7bJB5GeF4Li8qNAXCkRS6Q/view?usp=share_link) |
 | Linux             | x86 64-bit   | [Download](https://drive.google.com/file/d/1qQxT57Z9FgGTt5JCIRzKn3VYHjw2Y7fo/view?usp=share_link)     | [Download](https://drive.google.com/file/d/1-BIXS6RcDZxfnayXHnVqDAHTTRoKsCSo/view?usp=share_link) |
 
 Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time Ortho4XP is opened, it can take up to 10-20 seconds before the main interface appears.
@@ -23,15 +32,13 @@ Before launching Ortho4XP, macOS users will have to remove macOS security restri
 
 2. Run the following which can several minutes to complete: `xattr -dr com.apple.quarantine *`
 
-Additionally, Rosetta is required for one of the tools used by Ortho4XP which can be installed by running the following from terminal: `softwareupdate --install-rosetta`
-
 # Manual setup
 
 For users who prefer not to use the bundled/packaged version, Ortho4XP can be set up manually by first [clicking here to download](https://github.com/shred86/Ortho4XP/archive/refs/heads/master.zip) this repository, extract it to a preferred location on your computer and follow the instructions for your operation system below.
 
 ## Windows
 
-1. Download and install [Python 3.12.3](https://www.python.org/downloads/release/python-3123/). Use the "Customize installation" option and make sure "pip" and "tcl/tk and IDLE" are selected on the Optional Features page and "Add python to environmental variables" is selected on the following page.
+1. Download and install [Python 3.13.5](https://www.python.org/downloads/). Use the "Customize installation" option and make sure "pip" and "tcl/tk and IDLE" are selected on the Optional Features page and "Add python to environmental variables" is selected on the following page.
 
 2. Run the installation script by opening `install_windows.bat`
 
