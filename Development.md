@@ -26,7 +26,7 @@ pyinstaller --noconfirm ^
     Ortho4XP.py
 ```
 
-**macOS 14.5:**
+**macOS 15.5:**
 ```
 pyinstaller --noconfirm \
     --paths=src \
@@ -61,16 +61,9 @@ pyinstaller --noconfirm \
 
 _Note: Using `-collect-submodules` is required for Linux which pulls in an additional file `_imagingmorph.cpython-312-x86_64-linux-gnu.so` into `_internal/PIL` during the build process. For some reason, this is required on Linux or the map will not load in the Tile and management window._
 
-When building the package on Windows, it has to be accomplished outside of a Python virtual environment (if used).
-
-When building the package on macOS or Linux, it can be accomplished either outside or inside of a Python virtual environment.
-
-For macOS, an additional step is required to get GDAL to work. Once the Ortho4XP package is built, copy the *.so files from your venv site-packages, `/Users/user_name/Projects/Ortho4XP/venv/lib/python3.12/site-packages/osgeo` and replace the ones in the package `dist/Ortho4XP/_internal/osgeo` folder. It's unknown at this time as to why this is required but was the only way to get GDAL to work properly.
-
 Since each package is specific to the operating system and architecture, unnecessary files can be deleted before distribution to reduce file size. The current files that are being removed:
 * The `win`, `mac` and/or `lin` folder inside the `Ortho4XP/Utils` directory, depending on which platform it's being built for.
 * If building for Windows, removing the *.whl files that this forked version added in the `win` folder.
-* `Old` folder inside `Ortho4XP/Utils/mac` folder since they are unused.
 
 # Notes
 
