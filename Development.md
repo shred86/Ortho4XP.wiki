@@ -26,7 +26,7 @@ pyinstaller --noconfirm ^
     Ortho4XP.py
 ```
 
-**macOS 15.5:**
+**macOS 26:**
 ```
 pyinstaller --noconfirm \
     --paths=src \
