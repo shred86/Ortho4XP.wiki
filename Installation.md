@@ -10,7 +10,7 @@ If updating from version 1.40.07, the full version must be downloaded. Move ever
 ![copy_example gif 57e118eab51f526109bf44e83be2e929](https://github.com/user-attachments/assets/2f920130-61c8-4e47-a6dc-690063cc731a)
 
 ## Updating from 1.40.08
-If updating from version 1.40.08, only the Ortho4XP executable file needs to be updated which can be downloaded using the link below under the "Update" column.
+If updating from version 1.40.08, meaning you installed the full version of Ortho4XP 1.40.08 previously (did not upgrade), only the Ortho4XP executable file needs to be updated which can be downloaded using the link below under the "Update" column.
 
 ## Download Links
 
