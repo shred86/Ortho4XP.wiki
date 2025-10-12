@@ -14,7 +14,7 @@ If updating from version 1.40.08, only the Ortho4XP executable file needs to be 
 
 ## Download Links
 
-### Version 14.1.09
+### Version 1.40.09
 | Operating System  | Architecture | Full Version | Update   |
 | ----------------- | ------------ | ------------ | -------- |
 | Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/19yrhcfkxIg8xAWYiYiMYyWGOwopVS2-n/view?usp=sharing)     | [Download](https://drive.google.com/file/d/1Xurlno6-GS-Qa930wH0TcP0tkaQKopEY/view?usp=sharing) |
