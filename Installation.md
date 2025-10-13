@@ -44,7 +44,11 @@ For users who prefer not to use the bundled/packaged version, Ortho4XP can be se
 
 ## Linux
 
-Steps will vary depending on your Linux distribution and version. For Debian based distributions, you will need the following packages for setting up using Python 3.12. Ortho4XP can also run on older versions of Python 3:
+Steps will vary depending on your Linux distribution and version.
+
+For Arch Linux based distributions, install `tk` and `gdal` with pacman. When installing python requirements, install everything listed in requirements.txt with the one exception that the version of gdal must match the version installed with pacman.
+
+For Debian based distributions, you will need the following packages for setting up using Python 3.12. Ortho4XP can also run on older versions of Python 3:
 * python3.12 
 * python3.12-venv (optional) 
 * python3.12-tk
