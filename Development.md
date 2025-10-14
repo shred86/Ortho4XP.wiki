@@ -42,7 +42,7 @@ pyinstaller --noconfirm \
     Ortho4XP.py
 ```
 
-**Linux (Debian):**
+**Linux (Debian & Arch Linux):**
 ```
 pyinstaller --noconfirm \
     --paths=src \
@@ -63,6 +63,7 @@ _Note: Using `-collect-submodules` is required for Linux which pulls in an addit
 
 Since each package is specific to the operating system and architecture, unnecessary files can be deleted before distribution to reduce file size. The current files that are being removed:
 * The `win`, `mac` and/or `lin` folder inside the `Ortho4XP/Utils` directory, depending on which platform it's being built for.
+* Replace `proj.db` in `_internal/pyproj/proj_dir/share/proj` with a newer version. In macOS with homebrew, a newer version can be found in `/opt/homebrew/Cellar/proj/9.7.0/share/proj`.
 * If building for Windows, removing the *.whl files that this forked version added in the `win` folder.
 
 # Notes
