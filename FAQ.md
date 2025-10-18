@@ -33,3 +33,7 @@ There is likely an incorrectly tagged feature in OSM as a coastline in an area w
 ## Why do some of my orthophotos have white squares?
 
 This is due to a server issue of the orthophoto provider. Delete the cached orthophotos by opening the Tile collection and management window, select the tile having issues (double click to make it the active tile), select the "Jpeg imagery" option under "Erase cached data" and click "Delete". Alternatively, browse to the `Ortho4XP/Orthophotos` directory (this is located in the `_internal` folder for users running the packaged version of Ortho4XP) and delete the tile folder. Rebuild the tile and the orthophoto will be redownloaded.
+
+## When using custom DEM files, Viewfinderpanorama tiles are downloading and overriding the custom dem.
+
+When using custom DEM files, first, make sure the `custom_dem` setting is blank in the Tile Config. You also need to have all of the custom DEM files that surround the tile you're trying to build or else Viewfinderpanorama DEM files will be downloaded and override your custom DEM files.
