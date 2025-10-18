@@ -16,7 +16,7 @@ If updating from a previous version, the full version must be downloaded. Move e
 | ----------------- | ------------ | ------------ | -------- |
 | Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1N7LhPBIT5DUTgsAeMlSPMTPjXcdEWSha/view?usp=sharing)     | N/A |
 | macOS 26        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1pRSlxSnIvWai58rxDma4zx7vPtRgfAmw/view?usp=sharing)     | N/A |
-| Linux (Debian 13)             | x86 64-bit   | [Download](https://drive.google.com/file/d/1rYino2Jxdh8wFtDNocecQgViMaysFIak/view?usp=sharing)     | N/A |
+| Debian 13             | x86 64-bit   | [Download](https://drive.google.com/file/d/1rYino2Jxdh8wFtDNocecQgViMaysFIak/view?usp=sharing)     | N/A |
 | Arch Linux (2025.10.01)       | x86 64-bit   | [Download](https://drive.google.com/file/d/1Vvs9_jNNCzGBJ_hRw6zpNYGRaRmIIqLs/view?usp=sharing)     | N/A |
 
 Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time Ortho4XP is opened, it can take up to 10-20 seconds before the main interface appears.
