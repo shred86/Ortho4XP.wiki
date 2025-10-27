@@ -37,3 +37,7 @@ This is due to a server issue of the orthophoto provider. Delete the cached orth
 ## When using custom DEM files, Viewfinderpanorama tiles are downloading and overriding the custom dem.
 
 When using custom DEM files, first, make sure the `custom_dem` setting is blank in the Tile Config. You also need to have all of the custom DEM files that surround the tile you're trying to build or else Viewfinderpanorama DEM files will be downloaded and override your custom DEM files.
+
+## When I build a tile, only a single (or a couple) orthophotos seem to be created.
+
+There is likely an incorrectly marked coastline in the OSM data. For example, if the tile at +50+006 is having this issue, open the coastline OSM file in the `OSM_data/+50+000/+51+006` titled +51+006_coastline.osm.bz2 using an application such as [JOSM](https://josm.openstreetmap.de). Look for a coastline that is incorrectly marked (e.g., water feature inland that is marked as a coastline) and either rename or delete it. Save the file and rebuild the tile. It's also recommended to update this in [OpenStreetMaps](https://www.openstreetmap.org/#map=15/50.99534/6.00615) so the issue is fixed for other users.
