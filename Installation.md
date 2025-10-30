@@ -5,19 +5,19 @@ Ortho4XP is a Python-based tool that relies on various dependencies. Two methods
 Download the version specific for your operating system and architecture. The download will contain the Ortho4XP application and a folder labeled `_internal` that contains all of the dependencies and files used by Ortho4XP. The application and `_internal` folder must be kept together. The data for Ortho4XP is located in `/_internal/Ortho4XP_Data/`.
 
 ## Updating
-If updating from a previous version, the full version must be downloaded. Move everything in the "Ortho4XP_Data" folder except "Utils" and "Providers" (unless you have modified or custom providers) **from your previous version of Ortho4XP** to the new version of Ortho4XP. After upgrading, open the Application Config window and click Save App Config to ensure the new `max_download_slots` setting is added to the config file.
+If updating from a previous version, the full version must be downloaded. Move everything in the "Ortho4XP_Data" folder except "Utils" and "Providers" (unless you have modified or custom providers) **from your previous version of Ortho4XP** to the new version of Ortho4XP.
 
 ![copy_example gif 57e118eab51f526109bf44e83be2e929](https://github.com/user-attachments/assets/2f920130-61c8-4e47-a6dc-690063cc731a)
 
 ## Download Links
 
-### Version 1.40.10
+### Version 1.40.11
 | Operating System  | Architecture | Full Version | Update   |
 | ----------------- | ------------ | ------------ | -------- |
-| Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1N7LhPBIT5DUTgsAeMlSPMTPjXcdEWSha/view?usp=sharing)     | N/A |
-| macOS 26        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1pRSlxSnIvWai58rxDma4zx7vPtRgfAmw/view?usp=sharing)     | N/A |
-| Debian 13             | x86 64-bit   | [Download](https://drive.google.com/file/d/1rYino2Jxdh8wFtDNocecQgViMaysFIak/view?usp=sharing)     | N/A |
-| Arch Linux (2025.10.01)       | x86 64-bit   | [Download](https://drive.google.com/file/d/1Vvs9_jNNCzGBJ_hRw6zpNYGRaRmIIqLs/view?usp=sharing)     | N/A |
+| Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1WAuKEk7ir8nq6VyT8GZTXYJB5W_ibrU2/view?usp=sharing)     | N/A |
+| macOS 26        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1btN1LAEEFDmH_0AFWIm9p05WIWFKs2iz/view?usp=sharing)     | N/A |
+| Debian 13             | x86 64-bit   | [Download](https://drive.google.com/file/d/1HP8fHdu0GJQqmFiXf1ENpqSje2AAyVsE/view?usp=sharing)     | N/A |
+| Arch Linux (2025.10.01)       | x86 64-bit   | [Download](https://drive.google.com/file/d/1X9ta0VwlTRmmA7jGfXQBIfwO9Yrqi-kR/view?usp=sharing)     | N/A |
 
 Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time Ortho4XP is opened, it can take up to 10-20 seconds before the main interface appears.
 
