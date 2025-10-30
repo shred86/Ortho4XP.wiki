@@ -15,7 +15,7 @@ If updating from a previous version, the full version must be downloaded. Move e
 | Operating System  | Architecture | Full Version | Update   |
 | ----------------- | ------------ | ------------ | -------- |
 | Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1WAuKEk7ir8nq6VyT8GZTXYJB5W_ibrU2/view?usp=sharing)     | N/A |
-| macOS 26        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1btN1LAEEFDmH_0AFWIm9p05WIWFKs2iz/view?usp=sharing)     | N/A |
+| macOS 26        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1-P1ajgo3FpPl0ZjA_dL3UYRO6-ImHEpc/view?usp=sharing)     | N/A |
 | Debian 13             | x86 64-bit   | [Download](https://drive.google.com/file/d/1HP8fHdu0GJQqmFiXf1ENpqSje2AAyVsE/view?usp=sharing)     | N/A |
 | Arch Linux (2025.10.01)       | x86 64-bit   | [Download](https://drive.google.com/file/d/1X9ta0VwlTRmmA7jGfXQBIfwO9Yrqi-kR/view?usp=sharing)     | N/A |
 
