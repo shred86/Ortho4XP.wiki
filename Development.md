@@ -8,6 +8,8 @@ With any new or revised functions and methods, [typing](https://docs.python.org/
 
 [PyInstaller](https://pyinstaller.org/en/stable/) is used to bundle Ortho4XP its dependencies into a single package allowing a user to run Ortho4XP without any additional setup.
 
+For macOS, an [issue was identified](https://github.com/shred86/Ortho4XP/issues/71) where certain tiles result in higher mesh sizes depending on the numpy build. Numpy offers [two builds](https://pypi.org/project/numpy/#files) for macOS ARM, macosx_11_0_arm64 and macosx_14_0_arm64. The issue exists with the macosx_14_0_arm64 build which is what is installed by default using `pip`. To avoid this issue, download the macosx_11_0_arm64 build and install it manually using, for example, `pip install numpy-2.3.4-cp313-cp313-macosx_11_0_arm64.whl`.
+
 The following arguments were used with PyInstaller to build the package:
 
 **Windows 11 (Command Prompt):**
