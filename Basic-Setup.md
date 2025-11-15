@@ -46,11 +46,11 @@ Building tiles can be accomplished individually or as a batch. For first time us
 
 # Building multiple tiles
 
-1. Specify the regions for building tiles in the [Tiles Collection and Management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#tiles-collection-and-management-window) by holding Shift and clicking (left) the desired areas which will be indicated by a red box.
+1. Specify the regions for building tiles in the [Tiles Collection and Management window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#tiles-collection-and-management-window) by holding Shift and clicking (left) the desired areas which will be indicated by a red box.
 
-2. Specify the imagery source and zoom level on the top of the Ortho4XP [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window). These are the settings that will be used for all tiles.
+2. Specify the imagery source and zoom level on the top of the Ortho4XP [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#main-window). These are the settings that will be used for all tiles.
 
-3. On the left side of the same window under "Batch build tiles", select the top five options, "Assemble vector data", "Triangulate 3D mesh", "Draw water masks", "Build imagery/DSF" and "Extract overlays". Select "Batch Build" and text in the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface#main-window) output section should start appearing as the tiles are being built. If a tile has a configuration file, it will be used. If it does not have a configuration file, a tile configuration file will be created using the global tile settings.
+3. On the left side of the same window under "Batch build tiles", select the top five options, "Assemble vector data", "Triangulate 3D mesh", "Draw water masks", "Build imagery/DSF" and "Extract overlays". Select "Batch Build" and text in the [main window](https://github.com/shred86/Ortho4XP/wiki/User-Interface-&-Settings#main-window) output section should start appearing as the tiles are being built. If a tile has a configuration file, it will be used. If it does not have a configuration file, a tile configuration file will be created using the global tile settings.
 
 4. The "Override tile cfg" option can be used if a user wants to force using global tile settings which will overwrite any existing tile configurations, including their zones.
 
