@@ -11,13 +11,13 @@ If updating from a previous version, the full version must be downloaded. Move e
 
 ## Download Links
 
-### Version 1.40.12
+### Version 1.40.13
 | Operating System  | Architecture | Full Version | Update   |
 | ----------------- | ------------ | ------------ | -------- |
-| Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/14X_ruVFwzwexJLVTnCU3AZdX8XaxxhJV/view?usp=sharing)     | N/A |
-| macOS 26        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1H_3MIPvbb5oxU0_L6sjJaI-74apigqUY/view?usp=sharing)     | N/A |
-| Debian 13             | x86 64-bit   | [Download](https://drive.google.com/file/d/1ZxzpvLHp-Q8JaF70ZFZJmvPL_6BFpFH-/view?usp=sharing)     | N/A |
-| Arch Linux (2025.10.01)       | x86 64-bit   | [Download](https://drive.google.com/file/d/1l-tB9yEGeXdVNP4sVIuNqRMzO4ttDxzZ/view?usp=sharing)     | N/A |
+| Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1miNMXQtKXrQqs41ulshbb-cWMCPZVYKq/view?usp=sharing)     | N/A |
+| macOS 26        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1nt8RN4l_LlKHnDbL24awRc8lLC_3iTTH/view?usp=sharing)     | N/A |
+| Debian 13             | x86 64-bit   | [Download](https://drive.google.com/file/d/158f7OnjR6WeqjSaywHVZ-4kyOKZdufP7/view?usp=sharing)     | N/A |
+| Arch Linux (2025.10.01)       | x86 64-bit   | [Download](https://drive.google.com/file/d/1erZ7X96ZxTwZk0f0L-61LxdKe7S7e55C/view?usp=sharing)     | N/A |
 
 Launch Ortho4XP by opening the Ortho4XP executable. A Command Prompt or Terminal window will appear which will need to remain open while the application is open. The first time Ortho4XP is opened, it can take up to 10-20 seconds before the main interface appears.
 
