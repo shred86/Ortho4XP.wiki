@@ -10,7 +10,13 @@ With any new or revised functions and methods, [typing](https://docs.python.org/
 
 For macOS, an [issue was identified](https://github.com/shred86/Ortho4XP/issues/71) where certain tiles result in higher mesh sizes depending on the numpy build. Numpy offers [two builds](https://pypi.org/project/numpy/#files) for macOS ARM, macosx_11_0_arm64 and macosx_14_0_arm64. The issue exists with the macosx_14_0_arm64 build which is what is installed by default using `pip`. To avoid this issue, download the macosx_11_0_arm64 build and install it manually using, for example, `pip install numpy-2.3.4-cp313-cp313-macosx_11_0_arm64.whl`.
 
-The following arguments were used with PyInstaller to build the package:
+Use the provided Ortho4XP.spec file to build the package:
+
+```
+pyinstaller --noconfirm Ortho4XP.spec
+```
+
+To build the package directly (without the .spec file):
 
 **Windows 11 (Command Prompt):**
 ```
@@ -65,8 +71,7 @@ _Note: Using `-collect-submodules` is required for Linux which pulls in an addit
 
 Since each package is specific to the operating system and architecture, unnecessary files can be deleted before distribution to reduce file size. The current files that are being removed:
 * The `win`, `mac` and/or `lin` folder inside the `Ortho4XP/Utils` directory, depending on which platform it's being built for.
-* Replace `proj.db` in `_internal/pyproj/proj_dir/share/proj` with a newer version. In macOS with homebrew, a newer version can be found in `/opt/homebrew/Cellar/proj/9.7.0/share/proj`.
-* If building for Windows, removing the *.whl files that this forked version added in the `win` folder.
+* If building for Windows or Mac, removing the *.whl files that this forked version added in the `win` or `mac` folder.
 
 # Notes
 
