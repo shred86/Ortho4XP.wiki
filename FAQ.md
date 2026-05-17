@@ -26,6 +26,8 @@ This happens if `custom_overlay_src` is not set to the `X-Plane 12 Global Scener
 
 This is likely caused by an issue with the OSM data resulting in the airfield not being appropriately flattened. To fix this, encode its boundary as a closed way on OSM (don’t forget to add the tag ”aeroway”=”aerodrome”, then (optional but recommended) one tag for its name and one for its ICAO code). Pay attention to reuse as much as possible existing OSM nodes, and to close the way.
 
+Another solution is increasing the `apt_smoothing_pix` setting. For example, KSEZ has this issue with an uneven runway and increasing the `apt_smoothing_pix` from `8` to `75` will mostly resolve the issue.
+
 ## Why is one of the tiles completely filled with water?
 
 There is likely an incorrectly tagged feature in OSM as a coastline in an area where it does not exist. To fix this, you can manually open the OSM coastline file in the JOSM application, delete the incorrectly placed coastline and re-build the tile. The OSM coastline file is located in `Ortho4XP/OSM_data/tile_folder/specific_tile/*_coastline.osm.bz2`. To prevent issues for future users, you should also submit a change to [OSM](https://www.openstreetmap.org/).
