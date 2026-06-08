@@ -12,7 +12,7 @@ If updating from a previous version, the full version must be downloaded. Move e
 ## Download Links
 
 ### Version 1.40.13
-| Operating System  | Architecture | Full Version | Checksum (SHA256)   |
+| Operating System  | Architecture | Full Version | SHA-256 hash   |
 | ----------------- | ------------ | ------------ | -------- |
 | Windows 10/11        | x86 64-bit   | [Download](https://drive.google.com/file/d/1miNMXQtKXrQqs41ulshbb-cWMCPZVYKq/view?usp=sharing)     | 7967efca5f6b0ee4e7e76973e34edbdbc15b152377ffdde3aa753864def7a866 |
 | macOS 26        | ARM 64-bit   | [Download](https://drive.google.com/file/d/1nt8RN4l_LlKHnDbL24awRc8lLC_3iTTH/view?usp=sharing)     | b80e36fa4bad408eff9d9180824e5bda2a2d653890413c9b48671e7d283acd0b |
